@@ -1,5 +1,3 @@
-## Installation
-
 To clone the repo and the `eod2_data` submodule
 
 ```
