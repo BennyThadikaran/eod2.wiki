@@ -5,7 +5,8 @@ An automated python script to download and update NSE stocks, indices, and deliv
 Stock Data is stored as CSV files and adjusted for splits and bonus. Ideal for use in backtesting.
 
 **Update**
-- 10th Jul 2023: Added an optional feature to format bhavcopy in Amibroker format. To enable this feature, edit Config.py and set `AMIBROKER = True`.
+- 10th Jul 2023: Added an optional feature to format bhavcopy in Amibroker format.
+   - To enable this feature, edit `Config.py` and set `AMIBROKER = True`.
    - On first run, the `eod2_data/amibroker` folder will be created and 365 days of bhavcopy data is downloaded and formatted.
    - Executing `py defs.py` will now print the script version and configuration info.
 - 23rd May 2023: Major rework on the code and new added features
