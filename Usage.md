@@ -23,7 +23,7 @@ For Windows users: **[Automating Python Scripts Using Windows Task Scheduler ](h
 
 `py plot.py tcs`
 
-![plot screenshot](https://raw.githubusercontent.com/BennyThadikaran/eod2/main/images/plot.png)
+![plot screenshot](https://res.cloudinary.com/doyu4uovr/image/upload/e_improve,f_auto/v1689126755/EOD2/plot_tb7oq2.png)
 
 Dark Blue bars represent above-average delivery and traded volume.
 [See Analysing Delivery data](delivery-analysis.md).
@@ -49,11 +49,11 @@ See [Analysing delivery data](delivery-analysis.md) for explanation.
 
 `py dget.py hdfcbank marksans idfcfirstb`
 
-![dget.py screenshot](https://raw.githubusercontent.com/BennyThadikaran/eod2/main/images/dget-args.png)
+![dget.py screenshot](https://res.cloudinary.com/doyu4uovr/image/upload/f_auto/v1689126755/EOD2/dget-args_xy0suw.png)
 
 `py dget.py`
 
-![dget.py screenshot](https://raw.githubusercontent.com/BennyThadikaran/eod2/main/images/dget.png)
+![dget.py screenshot](https://res.cloudinary.com/doyu4uovr/image/upload/f_auto/v1689126755/EOD2/dget_wq05gi.png)
 
 If no symbols are specified, a default list of symbols are displayed.
 To edit this list, open dget.py in a text editor and edit the symbols in the watch variable.
