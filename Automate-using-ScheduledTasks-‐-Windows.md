@@ -1,52 +1,27 @@
-From your Windows Desktop,
-
-Press `WIN` + `x` to open an options menu and type `i` to open `PowerShell`
-
-### 1. Get Python3 executable path
-
-The default path should be `C:\Windows\py.exe` unless you installed differently. Type `Get-Command py` and copy the path under `Source`.
-
-![Get-Command py output on PowerShell](https://res.cloudinary.com/doyu4uovr/image/upload/s--SosqXecG--/f_auto/v1689259036/EOD2/Get-Command_lgcrds.png)
-
-### 2. Create some variables.
-`$PY_EXE` is the python executable path. This is from Step 1.
+**Copy the below lines and save it as `eod.ps1` in the project folder.******
 ```bash
-$PY_EXE = 'C:\Windows\py.exe'
+$LOG_FILE = "$([Environment]::GetFolderPath('Desktop'))\tasks.log"
+
+py init.py >> "$LOG_FILE" 2>&1
 ```
+The above script will run `py init.py` and save all output to `tasks.log` on your Desktop
 
-Replace the `<init.py-path>` below with the full path to `init.py` in the project folder.
+### Create a task with [ScheduledTasks](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/?view=windowsserver2022-ps)
+
+Open the project folder in **` File Explorer `.** Press `ALT + f` to open the file menu. Press `r` to open **` PowerShell `** in the project folder.
+
+Copy-paste the below commands into `PowerShell` and press enter. 
 ```bash
-$PY_SCRIPT = '<init.py-path>'
-```
+$ACTION = New-ScheduledTaskAction -Execute "powershell.exe" -Argument ".\eod.ps1" -WorkingDirectory (Get-Location).path
 
-`$LOG_FILE` is the path to log the output of the script. So you know if the script ran or if any errors occurred. I prefer this file on my Desktop, so whenever the file appears on my Desktop, i can read and delete it.
-
-Don't forget to replace `<userName>` with your Windows user name.
-```bash
-$LOG_FILE = 'C:\Users\<userName>\Desktop\task.log'
-```
-
-### 3. Create a task with [ScheduledTasks](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/?view=windowsserver2022-ps)
-
-Now that the variables are defined, you can just copy paste the next commands into the PowerShell and press enter.
-
-This will execute `init.py` and append all output including errors to $LOG_FILE i.e task.log
-```bash
-$ACTION = New-ScheduledTaskAction -Execute $PY_EXE -Argument "$PY_SCRIPT >> $LOG_FILE 2>&1"
-```
-
-This will schedule the task for 7:15pm from Monday to Friday.
-```bash
 $TRIGGER = New-ScheduledTaskTrigger -Weekly -At 19:15 -DaysOfWeek Monday,Tuesday,Wednesday,Thursday,Friday
+
+Register-ScheduledTask -Action $ACTION -Trigger $TRIGGER -TaskPath "$env:UserName" -TaskName 'EOD2' -Description 'EOD2 Market data sync'
 ```
 
-Finally we register the Scheduled Task with the task name `EOD2`
-```bash
-Register-ScheduledTask -Action $ACTION -Trigger $TRIGGER -TaskPath 'Benny' -TaskName 'EOD2' -Description 'EOD2 Market data sync'
-```
-![Register-ScheduledTask output](https://res.cloudinary.com/doyu4uovr/image/upload/s--AQVyWuIo--/f_auto/v1689259037/EOD2/tasksch_eoj0ml.png)
-
-If everything went well you should see the above output.
+1. First line creates a task to execute `eod.ps1` from the project folder.
+1. Task will run at 7:15pm from Monday to Friday.
+2. The last line will register the Scheduled Task with the task name `EOD2`
 
 If you wish to remove the task, open PowerShell and type `Unregister-ScheduledTask -TaskName 'EOD2'` and press enter.
 
