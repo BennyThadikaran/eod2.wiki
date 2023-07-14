@@ -1,5 +1,18 @@
 # EOD2
 
+* ### Installation
+  * ### [Linux and Mac](Installation-for-Linux-and-Mac-users)
+
+  * ### [Windows](Installation-for-Windows)
+
+* ### [Usage](Usage)
+
+* ### [Delivery Analysis](Delivery-Analysis)
+
+* ### [Automate using Crontab](Automate-using-Crontab-‐-Linux)
+
+* ### [Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)
+
 An automated python script to download and update NSE stocks, indices, and delivery data.
 
 Stock Data is stored as CSV files and adjusted for splits and bonus. Ideal for use in backtesting.
