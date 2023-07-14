@@ -2,7 +2,7 @@ EOD2 requires Python and pip version 3 preferably the latest stable version.
 
 Git users can see instructions at the bottom. Its not the typical git clone, so read carefully.
 
-### Instructions for Non Git Users
+### For Non Git Users
 
 Download the zip file for this repository and extract the contents.
 
