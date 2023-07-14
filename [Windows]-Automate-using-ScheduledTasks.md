@@ -2,24 +2,33 @@ From your Windows Desktop,
 
 Press `WIN` + `x` to open an options menu and type `i` to open `PowerShell`
 
-### Get Python3 executable path
+### 1. Get Python3 executable path
 
 The default path should be `C:\Windows\py.exe` unless you installed differently. Type `Get-Command py` and copy the path under `Source`.
 
 ![Get-Command py output on PowerShell](https://res.cloudinary.com/doyu4uovr/image/upload/s--SosqXecG--/f_auto/v1689259036/EOD2/Get-Command_lgcrds.png)
 
-### Create some variables.
-
-Make sure the $LOG_FILE is a file on the Desktop, so you know when the script has executed.
+### 2. Create some variables.
+`$PY_EXE` is the python executable path. This is from Step 1.
 ```bash
-$PY_EXE = 'C:\Windows\py.exe'  # path from above command
-$PY_SCRIPT = '<path to EOD2/init.py' # path to EOD2 init.py
-$LOG_FILE = 'C:\Users\Tony\Desktop\task.log' # Output of script will be logged to this file
+$PY_EXE = 'C:\Windows\py.exe'
 ```
 
-### Create a task with [ScheduledTasks](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/?view=windowsserver2022-ps)
+Replace the `<init.py-path>` below with the full path to `init.py` in the project folder.
+```bash
+$PY_SCRIPT = '<init.py-path>'
+```
 
-You can just copy paste the next commands into the PowerShell.
+`$LOG_FILE` is the path to log the output of the script. So you know if the script ran or if any errors occurred. I prefer this file on my Desktop, so whenever the file appears on my Desktop, i can read and delete it.
+
+Don't forget to replace `<userName>` with your Windows user name.
+```bash
+$LOG_FILE = 'C:\Users\<userName>\Desktop\task.log'
+```
+
+### 3. Create a task with [ScheduledTasks](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/?view=windowsserver2022-ps)
+
+Now that the variables are defined, you can just copy paste the next commands into the PowerShell and press enter.
 
 This will execute `init.py` and append all output including errors to $LOG_FILE i.e task.log
 ```bash
@@ -42,3 +51,5 @@ If everything went well you should see the above output.
 If you wish to remove the task, open PowerShell and type `Unregister-ScheduledTask -TaskName 'EOD2'` and press enter.
 
 You can read more about [Windows Scheduled tasks](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/?view=windowsserver2022-ps)
+
+**NSE Daily reports are updated after 7 pm, so ideally schedule script execution post 7 pm only.**
