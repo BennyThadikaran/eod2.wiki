@@ -1,5 +1,3 @@
-# EOD2
-
 * ### Installation
   * ### [Linux and Mac](Installation-for-Linux-and-Mac)
 
