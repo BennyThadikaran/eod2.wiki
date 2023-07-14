@@ -11,6 +11,8 @@
 
 * ### [Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)
 
+***
+
 An automated python script to download and update NSE stocks, indices, and delivery data.
 
 Stock Data is stored as CSV files and adjusted for splits and bonus. Ideal for use in backtesting.
