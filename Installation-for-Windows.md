@@ -36,7 +36,7 @@ To clone the repo and the `eod2_data` submodule
 git clone --recurse-submodules https://github.com/BennyThadikaran/eod2.git
 ```
 
-> If you cloned the repo without `--recurse-submodules` and the eod2_data folder is empty, run `git submodule update` to resolve.
+> If you cloned the repo without `--recurse-submodules` and the eod2_data folder is empty, run `git submodule update --init` to resolve.
 
 Install Dependencies with pip3
 
