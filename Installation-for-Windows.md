@@ -22,10 +22,10 @@ Run `setup.py` to download and extract the `eod2_data` folder. This folder conta
 py setup.py
 ```
 
-Run `init.py` to get updated with the latest data.
+Run `src\init.py` to get updated with the latest data.
 
 ```bash
-py init.py
+py src\init.py
 ```
 
 ### For Git users
@@ -44,14 +44,14 @@ Install Dependencies with pip3
 pip install -r requirements.txt
 ```
 
-Run `init.py` to get the latest data.
+Run `src\init.py` to get the latest data.
 
 ```bash
-py init.py
+py src\init.py
 ```
 
 `Pandas` and `Requests` are the primary dependencies. Mplfinance is optional. Only required for plotting data using plot.py
 
-`eod2_data` folder contains all the stock data in `daily` and `delivery` folders
+`src\eod2_data` folder contains all the stock data in `daily` and `delivery` folders
 
-To update the latest code changes without affecting `eod2_data` folder, run `git pull` from the project root folder.
+To update the latest code changes without affecting `src\eod2_data` folder, run `git pull` from the project root folder.
