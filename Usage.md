@@ -1,5 +1,7 @@
 All Commands assume you are running from the project's `src` folder.
 
+**To sync data to the current date**
+
 `py init.py`
 
 Output
