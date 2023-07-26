@@ -13,7 +13,7 @@ Stock Data is stored as CSV files and adjusted for splits and bonus.
  - Readily usable with tools like Pandas, Backtrader etc.
  - Usable in Market analysis and technical analysis.
 
-**Update**
+## Update
 - 22nd Jul 2023: Major changes to folder structure, centralized configuration, code improvements.
    - All EOD2 python code is now moved into `src` folder providing separation of core python code from other files. Also useful for those using python venv within the project root.
    - All EOD2 configuration is now centralized into `defs/Config.py`. To override the config, create a `user.json` in defs folder. See [wiki on configuration](https://github.com/BennyThadikaran/eod2/wiki/Usage#configuration)
