@@ -1,25 +1,24 @@
-* ### Installation
-  * ### [Linux and Mac](Installation-for-Linux-and-Mac)
-
-  * ### [Windows](Installation-for-Windows)
-
-* ### [Usage](Usage)
-
-* ### [Delivery Analysis](Delivery-Analysis)
-
-* ### [Automate using Crontab](Automate-using-Crontab-‐-Linux)
-
-* ### [Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)
-
+* **Installation**
+  * **[Linux and Mac](Installation-for-Linux-and-Mac)**
+  * **[Windows](Installation-for-Windows)**
+* **[Usage](Usage)**
+* **[Delivery Analysis](Delivery-Analysis)**
+* **[Automate using Crontab](Automate-using-Crontab-‐-Linux)**
+* **[Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)**
 ***
 
 An automated python script to download and update NSE stocks, indices, and delivery data.
 
-Stock Data is stored as CSV files and adjusted for splits and bonus. Ideal for use in backtesting.
+Stock Data is stored as CSV files and adjusted for splits and bonus.
+ - Readily usable with tools like Pandas, Backtrader etc.
+ - Usable in Market analysis and technical analysis.
 
 **Update**
+- 22nd Jul 2023: Major changes to folder structure, centralized configuration, code improvements.
+   - All EOD2 python code is now moved into `src` folder providing separation of core python code from other files. Also useful for those using python venv within the project root.
+   - All EOD2 configuration is now centralized into `defs/Config.py`. To override the config, create a `user.json` in defs folder. See [wiki on configuration](https://github.com/BennyThadikaran/eod2/wiki/Usage#configuration)
 - 10th Jul 2023: Added an optional feature to format bhavcopy in Amibroker format.
-   - To enable this feature, edit `Config.py` and set `AMIBROKER = True`.
+   - ~~To enable this feature, edit `Config.py` and set `AMIBROKER = True`.~~ See [wiki on configuration](https://github.com/BennyThadikaran/eod2/wiki/Usage#configuration).
    - On first run, the `eod2_data/amibroker` folder will be created and 365 days of bhavcopy data is downloaded and formatted.
    - Executing `py defs.py` will now print the script version and configuration info.
 - 23rd May 2023: Major rework on the code and new added features
@@ -41,6 +40,6 @@ Stock Data is stored as CSV files and adjusted for splits and bonus. Ideal for u
 
 ## Notes
 
-- CSV files for OHLC and delivery data can be found in `eod2_data/daily` and `eod2_data/delivery`.
+- CSV files for OHLC and delivery data can be found in `src/eod2_data/daily` and `src/eod2_data/delivery`.
 - All available indices are listed in 'sector_watchlist.csv'. Additional indices can be added by editing this file.
 - **Stock data before 2005 may not be fully adjusted** as NSE does not provide adjustment data before this year.
