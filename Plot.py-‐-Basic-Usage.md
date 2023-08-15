@@ -1,7 +1,7 @@
-Plot.py has been rewritten to provide many additional options and improved charts. It works like any command line application with options.
+Plot.py has been rewritten to provide improved, customizable charts and new indicators for analysis. It works like any command line application with options.
 
 ## Plotting a chart
-To plot a single chart, use the `--sym` option providing the symbol name.
+To plot a single chart, use the `--sym` option providing the symbol name. You can also provide multiple symbols but for now lets stick to one.
 
 ```py plot.py --sym tcs```
 
@@ -9,7 +9,7 @@ To plot a single chart, use the `--sym` option providing the symbol name.
 
 Press 'q' to quit the chart.
 
-By default, plot.py uses the daily timeframe. To display weekly timeframe charts, use `--tf` option.
+By default, plot.py uses the daily timeframe. To display weekly timeframe charts, use `--tf` option passing the 'weekly' argument.
 
 ```py plot.py --sym tcs --tf weekly```
 
@@ -53,7 +53,7 @@ I read about MRS in Stan Weinstein's book 'Secrets For Profiting in Bull and Bea
 
 The MRS is calculated by dividing the regular RS by its 52 period moving average.
 
-MRS = ( RS / SMA(RS, 52) - 1) * 100
+MRS = ( RS / SMA(RS, 52) - 1 ) * 100
 
 This essentially compares the RS to its 52 period moving average.
 - MRS is 0, if RS is exactly equal to its moving average.
@@ -64,11 +64,16 @@ This is the same as Dorsey RS with the additional MA comparison.
 
 You can read more on [Manfeild Relative Strength - chartmill.com](https://www.chartmill.com/documentation/technical-analysis/indicators/35-Mansfield-Relative-Strength). Also read Stan Weinstein's book which provides numerous examples on using this indicator.
 
-To add this indicator to chart, use `--m-rs` option. It is best used with the weekly chart. Notice the helpful zero line (dashed line) on the indicator in the chart below.
+To add this indicator to chart, use `--m-rs` option. It is best used with the weekly chart.
 
-```py plot.py --sym tcs --tf weekly --m-rs```
+```py plot.py --sym 'm&m' --tf weekly --m-rs```
+> Take note 'm&m' in single quotes. Stocks with '&' and \<space\> characters in the name must be quoted to avoid errors.
+>
+> Other examples would be 'nifty 50', 'il&fseng'.
 
 ![M&M weekly chart with Manfield relative strength indicator](https://res.cloudinary.com/doyu4uovr/image/upload/s--C4VeikN8--/c_scale,f_auto,w_800/v1692094406/EOD2/m_m-weekly-mrs_paiiq4.png)
+
+Notice the helpful zero line (dashed line) on the indicator in the chart above.
 
 **To replicate the charts from Stan Weinstein's book, see below**
 
@@ -79,10 +84,10 @@ To add this indicator to chart, use `--m-rs` option. It is best used with the we
 ### Support and Resistance
 We can plot support and resistance lines on chart with the `--snr` option.
 
-- To mark a resistance level, 2 candles with successive highs must be followed by 2 candles with successive lows.
-- To mark a support level, 2 candles with successive lows must be followed by 2 candles with successive highs.
+- A resistance level is marked when, 2 candles with successive highs are followed by 2 candles with successive lows.
+- A support level is marked when, 2 candles with successive lows are followed by 2 candles with successive highs.
 
-To simplify, its a 4 bar V shaped price rejection. It's not perfect but does its job reasonably well.
+To simplify, its a 4 bar V shaped price rejection. It's not perfect but does its job reasonably well. See the chart below.
 
 ![Ratnamani weekly chart with support and resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--Q4wvVeE0--/c_scale,f_auto,w_800/v1692098752/EOD2/ratnamani-weekly-snr_qyjrxe.png)
 
