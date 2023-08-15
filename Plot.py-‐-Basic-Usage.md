@@ -76,6 +76,16 @@ To add this indicator to chart, use `--m-rs` option. It is best used with the we
 
 ![TCS weekly chart with 30 Week MA, Manfield RS and volume](https://res.cloudinary.com/doyu4uovr/image/upload/s--8i_eMc1u--/c_scale,f_auto,w_800/v1692094407/EOD2/tcs-weekly-stan_pxs8bv.png)
 
+### Support and Resistance
+We can plot support and resistance lines on chart with the `--snr` option.
+
+- To mark a resistance level, 2 candles with successive highs must be followed by 2 candles with successive lows.
+- To mark a support level, 2 candles with successive lows must be followed by 2 candles with successive highs.
+
+To simplify, its a 4 bar V shaped price rejection. It's not perfect but does its job reasonably well.
+
+![Ratnamani weekly chart with support and resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--Q4wvVeE0--/c_scale,f_auto,w_800/v1692098752/EOD2/ratnamani-weekly-snr_qyjrxe.png)
+
 You don't have to type all these options every time. I will show you an easier way in the next section.
 
 Play around with these options and familiarize yourself before moving to the next section.
