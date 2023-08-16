@@ -55,11 +55,11 @@ To add this indicator to chart, use `--rs` option
 
 ![Escorts chart with Dorsey Relative strength indicator](https://res.cloudinary.com/doyu4uovr/image/upload/s--0hay5nIL--/c_scale,f_auto,w_800/v1692094406/EOD2/escorts-rs_yvlomr.png)
 
-### Manfeild Relative Strength (MRS)
+### Manfeild Relative Strength
 
-I read about MRS in Stan Weinstein's book 'Secrets For Profiting in Bull and Bear Markets'. I highly recommend you to read this book.
+I read about this indicator in Stan Weinstein's book 'Secrets For Profiting in Bull and Bear Markets'. I highly recommend you to read the book.
 
-The MRS is calculated by dividing the regular RS by its 52 period moving average.
+The Manfeild Relative Strength (MRS) is calculated by dividing the regular RS by its 52 period moving average.
 
 MRS = ( RS / SMA(RS, 52) - 1 ) * 100
 
