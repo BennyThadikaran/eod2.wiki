@@ -27,11 +27,17 @@ To add volume, use `-v` or `--volume`
 
 ### Moving Averages
 
-To add simple moving average to the chart, use `--sma`
+To add **Simple moving average** to the chart, use `--sma`.
 
 ```py plot.py --sym icicibank --sma 50```
 
-To add multiple moving averages, use space separated values
+To add **Exponential moving average**, use `--ema`.
+
+```py plot.py --sym icicibank --ema 30```
+
+> EMA is calculated exactly the same as TradingView. (Switch on adjusted prices to compare)
+
+To add multiple moving averages, use space separated values.
 
 ```py plot.py --sym icicibank --sma 50 100 200```
 
