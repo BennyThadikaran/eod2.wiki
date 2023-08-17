@@ -63,12 +63,9 @@ The Manfeild Relative Strength (MRS) is calculated by dividing the regular RS by
 
 MRS = ( RS / SMA(RS, 52) - 1 ) * 100
 
-This essentially compares the RS to its 52 period moving average.
-- MRS is 0, if RS is exactly equal to its moving average.
-- MRS is below 0, if RS is below its moving average.
-- MRS is above 0, if RS is above its moving average.
+This essentially compares the RS to its 52 period moving average. The MRS value less than 0, indicates the RS line is below the moving average and vice versa.  
 
-This is the same as Dorsey RS with the additional MA comparison.
+> An RS line with a moving average of RS line would display the same information as MRS.
 
 You can read more on [Manfeild Relative Strength - chartmill.com](https://www.chartmill.com/documentation/technical-analysis/indicators/35-Mansfield-Relative-Strength). Also read Stan Weinstein's book which provides numerous examples on using this indicator.
 
