@@ -1,6 +1,6 @@
 This is divided into 4 sections
 - [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
-- Plot.py - Watchlists and Presets
+- [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
 - Delivery Analysis - Using plot.py and dget.py
 - Configuration
 
