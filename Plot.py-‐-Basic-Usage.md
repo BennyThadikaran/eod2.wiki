@@ -15,6 +15,15 @@ By default, plot.py uses the daily timeframe. To display weekly timeframe charts
 
 ```py plot.py --sym tcs --tf weekly```
 
+## Study Charts from specific dates
+Its 17th Aug 2023 today, if i want to study charts from 17th March 2023; i can use `--date` option passing the date in ISO format (YYYY-MM-DD)
+
+This is useful to study charts during specific periods without future bias.
+
+```py plot.py --sym 'nifty 50' --date 2023-03-17```
+
+![Nifty 50 chart on 17 March 2023](https://res.cloudinary.com/doyu4uovr/image/upload/s--nxsEG6N---/c_scale,f_auto,w_800/v1692262430/EOD2/nifty50-2023-03-17_g4vmch.png)
+
 ## Chart Indicators
 
 ### Volume
@@ -65,7 +74,7 @@ MRS = ( RS / SMA(RS, 52) - 1 ) * 100
 
 This essentially compares the RS to its 52 period moving average. The MRS value less than 0, indicates the RS line is below the moving average and vice versa.  
 
-> An RS line with a moving average of RS line would display the same information as MRS.
+> An RS line along with a moving average of RS line would display the same information as MRS.
 
 You can read more on [Manfeild Relative Strength - chartmill.com](https://www.chartmill.com/documentation/technical-analysis/indicators/35-Mansfield-Relative-Strength). Also read Stan Weinstein's book which provides numerous examples on using this indicator.
 
@@ -79,6 +88,8 @@ To add this indicator to chart, use `--m-rs` option. It is best used with the we
 ![M&M weekly chart with Manfield relative strength indicator](https://res.cloudinary.com/doyu4uovr/image/upload/s--C4VeikN8--/c_scale,f_auto,w_800/v1692094406/EOD2/m_m-weekly-mrs_paiiq4.png)
 
 Notice the helpful zero line (dashed line) on the indicator in the chart above.
+
+By default, **MRS uses 52 on weekly and 60 on daily to calculate moving average.** Both are configurable.
 
 **To replicate the charts from Stan Weinstein's book, see below**
 
@@ -96,8 +107,15 @@ To simplify, its a 4 bar V shaped price rejection. It's not perfect but does its
 
 ![Ratnamani weekly chart with support and resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--Q4wvVeE0--/c_scale,f_auto,w_800/v1692098752/EOD2/ratnamani-weekly-snr_qyjrxe.png)
 
-You don't have to type all these options every time. I will show you an easier way in the next section.
+## Limiting Candles plotted
 
-Play around with these options and familiarize yourself before moving to the next section.
+By default, plot.py will plot 160 candles on daily and 140 candles on weekly. This is configurable but you can also use the `--period` passing an integer for the number of candles.
+
+```py plot.py --sym apollotyre --period 60```
+
+You wont need this option very often unless you wish to test your preference of periods to plot. We will discuss configuration later.
+
+Play around with these options and familiarize yourself.
+You don't have to type all these options every time. I will show you an easier way in the next section.
 
 Next we work with watchlists and presets.
