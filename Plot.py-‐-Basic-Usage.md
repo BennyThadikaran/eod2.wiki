@@ -89,7 +89,7 @@ To add this indicator to chart, use `--m-rs` option. It is best used with the we
 
 Notice the helpful zero line (dashed line) on the indicator in the chart above.
 
-By default, **MRS uses 52 on weekly and 60 on daily to calculate moving average.** Both are configurable.
+By default, MRS uses **52 on weekly and 60 on daily to calculate moving average.** Both are configurable.
 
 **To replicate the charts from Stan Weinstein's book, see below**
 
