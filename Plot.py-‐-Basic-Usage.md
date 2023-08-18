@@ -9,7 +9,7 @@ To plot a single chart, use the `--sym` option providing the symbol name. You ca
 
 ![TCS basic chart](https://res.cloudinary.com/doyu4uovr/image/upload/s--QXtRdEkQ--/c_scale,f_auto,w_800/v1692094406/EOD2/plot-tcs-basic_h7uksp.png)
 
-Press 'q' to quit the chart.
+Press 'q' to quit the chart. [See Matplotlib keyboard shortcuts](https://matplotlib.org/stable/users/explain/interactive.html#navigation-keyboard-shortcuts)
 
 By default, plot.py uses the daily timeframe. To display weekly timeframe charts, use `--tf` option passing the 'weekly' argument.
 
@@ -115,7 +115,14 @@ By default, plot.py will plot 160 candles on daily and 140 candles on weekly. Th
 
 You wont need this option very often unless you wish to test your preference of periods to plot. We will discuss configuration later.
 
+## Save Charts to File
+The chart window provides many features like displaying candle values, dates etc and mouse/keyboard interaction with the chart.
+
+If you prefer to save the charts to a file, you can do so with `--save` option.
+
+_The images are large so set your image viewer to resize to screen width._
+
 Play around with these options and familiarize yourself.
 You don't have to type all these options every time. I will show you an easier way in the next section.
 
-Next we work with watchlists and presets.
+Next we will work with [watchlists and presets](Plot.py-‐-Watchlists-and-Presets).
