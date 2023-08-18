@@ -119,7 +119,7 @@ By default, plot.py will plot 160 candles on daily and 140 candles on weekly. Th
 
 ```py plot.py --sym apollotyre --period 60```
 
-Use it to get a larger perspective or narrow your focus on a particular region of the chart. You can combine with [with `--date` for better result.](#study-charts-from-specific-dates).
+Use it to get a larger perspective or narrow your focus on a particular region of the chart. You can combine it with the [date option](#study-charts-from-specific-dates) for better result.
 
 ## Save Charts to File
 The chart window provides many features like displaying candle values, dates etc and mouse/keyboard interaction with the chart.
