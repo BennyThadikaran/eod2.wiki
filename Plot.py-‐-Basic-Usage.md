@@ -1,6 +1,12 @@
 # 15th Aug 2023 WIP: New plot.py is ready and will be pushed in a day or two. Just updating documentation ahead of time
 
-Plot.py has been rewritten to provide improved, customizable charts and new indicators for analysis. It works like any command line application with options.
+Plot.py has been rewritten to provide improved, customizable charts and new indicators for analysis. It adds new visual tools for delivery analysis. It works like any command line application with options.
+
+This tutorial divided into 4 sections
+- [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
+- [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
+- [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
+- Configuration
 
 ## Plotting a chart
 To plot a single chart, use the `--sym` option providing the symbol name. You can also provide multiple symbols but for now lets stick to one.
