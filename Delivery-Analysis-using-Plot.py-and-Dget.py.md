@@ -79,3 +79,9 @@ Going back to Glenmark chart from 23rd May 2023; i added volume, support & resis
 ![Glenmark chart from 23 May 2023 with volume, sma and suport & resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--N6dFaMJX--/c_scale,f_auto,w_800/v1692369947/EOD2/glenmark-vol-sma-snr-dlv_y2fakt.png)
 
 [Click here for larger image](https://res.cloudinary.com/doyu4uovr/image/upload/s--BLR2iKL9--/f_auto/v1692369947/EOD2/glenmark-vol-sma-snr-dlv_y2fakt.png)
+
+## Dget.py
+
+![Output of dget.py](https://res.cloudinary.com/doyu4uovr/image/upload/s--afzse50y--/f_auto/v1692386268/EOD2/dget-basic_xjnloy.png)
+
+![output of py dget.py --lookup hindunilvr](https://res.cloudinary.com/doyu4uovr/image/upload/s--aNHVingf--/c_scale,f_auto,w_800/v1692386268/EOD2/dget-lookup-hindunivlr_rlnkkz.png) 
