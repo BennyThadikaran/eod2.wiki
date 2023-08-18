@@ -1,4 +1,4 @@
-This is divided into 4 sections
+This tutorial divided into 4 sections
 - [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
 - [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
 - [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
@@ -39,9 +39,7 @@ You can resume from the last chart, using the same watchlist, by adding the **`-
 
 Since its tedious to type the symbol names, you can create your own watchlists.
 
-For now lets use a builtin watchlist. You can use the `--ls` option passing the `watch` argument
-
-`py plot.py --ls watch`
+For now lets use a builtin watchlist named `sectors`
 
 To load charts from `sectors` watchlist use the `--watch` option providing the watchlist name.
 
@@ -117,21 +115,20 @@ Next time, just use `--preset` option passing the preset name. It will load all 
 
 `py plot.py --preset sectors-w`
 
-## Listing presets
-
-In case you forgot the preset name, use `--ls` passing `preset`
-
-```bash
-py plot.py --ls preset
-# sectors-w
-```
-
-> **--ls** takes only 2 arguments **watch** or **preset**
-
 ## Remove a preset
 
 To remove a preset, use `--preset-rm` passing the preset name.
 
 ```bash
 py plot.py --preset-rm sectors-w
+```
+
+## Listing presets and watchlists
+
+In case you forgot the preset or watchlist names, use `--ls`
+
+```bash
+py plot.py --ls
+# WatchLists: sectors
+# No Presets
 ```
