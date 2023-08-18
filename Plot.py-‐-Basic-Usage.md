@@ -107,13 +107,13 @@ To simplify, its a 4 bar V shaped price rejection. It's not perfect but does its
 
 ![Ratnamani weekly chart with support and resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--Q4wvVeE0--/c_scale,f_auto,w_800/v1692098752/EOD2/ratnamani-weekly-snr_qyjrxe.png)
 
-## Limiting Candles plotted
+## Limiting Number of Candles plotted
 
 By default, plot.py will plot 160 candles on daily and 140 candles on weekly. This is configurable but you can also use the `--period` passing an integer for the number of candles.
 
 ```py plot.py --sym apollotyre --period 60```
 
-You wont need this option very often unless you wish to test your preference of periods to plot. We will discuss configuration later.
+Use it to get a larger perspective or narrow your focus on a particular region of the chart. You can combine with [with `--date` for better result.](#study-charts-from-specific-dates).
 
 ## Save Charts to File
 The chart window provides many features like displaying candle values, dates etc and mouse/keyboard interaction with the chart.
