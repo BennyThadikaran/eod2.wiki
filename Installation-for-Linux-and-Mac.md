@@ -6,6 +6,8 @@ Git users can see instructions at the bottom. Its not the typical git clone, so 
 
 `src/eod2_data` folder contains all the stock data in `daily` and `delivery` folders.
 
+**_Important: Make sure to read the wiki on Usage. Please raise an issue if you have any difficulty is installing or using my scripts. I respond to all issues and questions_ :relaxed:**
+
 ## For Non Git Users
 
 Download the zip file for this repository and extract the contents.
