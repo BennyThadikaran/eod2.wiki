@@ -1,5 +1,3 @@
-# 15th Aug 2023 WIP: New plot.py is ready and will be pushed in a day or two. Just updating documentation ahead of time
-
 Plot.py has been rewritten to provide improved, customizable charts and new indicators for analysis. It adds new visual tools for delivery analysis. It works like any command line application with options.
 
 This tutorial divided into 4 sections
