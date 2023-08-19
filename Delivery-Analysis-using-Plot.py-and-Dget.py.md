@@ -2,7 +2,7 @@ This is part 3 of the 4 part series on Plot.py. If you haven't read the previous
 - [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
 - [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
 - [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
-- Configuration
+- [Configuration](Configuration)
 
 ## Delivery Data
 
@@ -118,3 +118,5 @@ To add a new watchlist, use `--watch-add` passing a watchlist name and filename.
 To remove a watchlist, use `--watch-rm` passing the watchlist name.
 
 `py dget.py --watch-add mywatchlist`
+
+In the next section, I'll show you how to [configure and customise EOD2](Configuration)
