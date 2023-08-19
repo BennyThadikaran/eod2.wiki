@@ -1,3 +1,9 @@
+This is final part of the 4 part series on Plot.py. If you haven't read the previous parts, please use the links below:
+- [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
+- [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
+- [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
+- [Configuration](Configuration)
+
 EOD2 provides a number of configuration options to customize the scripts to your needs. 
 
 All default configuration is stored in `defs/Config.py`. However its not advisable to directly edit this file. As any future updates will overwrite these changes.
