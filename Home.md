@@ -5,6 +5,7 @@
 * **[Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)**
 * **[Plot.py - Watchlists and presets](Plot.py-‐-Watchlists-and-Presets)**
 * **[Plot.py - Delivery Analysis using Plot.py and Dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)**
+* **[Configuration](Configuration)**
 * **[Automate using Crontab - Linux](Automate-using-Crontab-‐-Linux)**
 * **[Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)**
 ***
