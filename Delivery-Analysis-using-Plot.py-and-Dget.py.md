@@ -52,7 +52,7 @@ The chart above show 4 different colored candles.
 
 - ![Red](https://placehold.co/15x15/ff0000/ff0000.png) `2x delivery`
 - ![DarkOrange](https://placehold.co/15x15/ff8c00/ff8c00.png) `1.5x delivery`
-- ![Blue](https://placehold.co/15x15/4961e9/4961e9.png) `1x delivery`
+- ![Blue](https://placehold.co/15x15/4961e9/4961e9.png) `> 1x delivery`
 - ![Grey](https://placehold.co/15x15/a9a9a9/a9a9a9.png) `Below average delivery`
 
 Candles with both `DQ` and `TQ` greater than 1.2x signals the presence of `IM`. These are marked with a **Dark blue star**.
@@ -82,6 +82,22 @@ Going back to Glenmark chart from 23rd May 2023; i added volume, support & resis
 
 ## Dget.py
 
-![Output of dget.py](https://res.cloudinary.com/doyu4uovr/image/upload/s--afzse50y--/f_auto/v1692386268/EOD2/dget-basic_xjnloy.png)
+Plot.py provides a visual representation of the data. Its useful to occasionally look at the numbers. Dget.py provides the delivery and volume numbers for deeper analysis. It has similar options to plot.py.
 
-![output of py dget.py --lookup hindunilvr](https://res.cloudinary.com/doyu4uovr/image/upload/s--aNHVingf--/c_scale,f_auto,w_800/v1692386268/EOD2/dget-lookup-hindunivlr_rlnkkz.png) 
+You can provide a list of symbols with `--sym`
+
+`py dget.py --sym tcs hcltech apltld hdfcbank pnb`
+
+or create a watchlist and pass it using `--watch`
+
+`py dget.py --watch mywatchlist`
+
+The data below is shown in multiples on their average. Values > 1 is above average and < 1 is below average. Volume is a multiple of average volume over 30 days.
+
+![Output of dget.py](https://res.cloudinary.com/doyu4uovr/image/upload/s--GnF_QXFT--/c_scale,f_auto,w_749/v1692426345/EOD2/dget-basic_cy2bsp.png)
+
+To lookup data on individual stocks for the past several days, use `-l` or `--lookup` passing the symbol name.
+
+`py dget.py -l hindunilvr`
+
+![output of py dget.py --lookup hindunilvr](https://res.cloudinary.com/doyu4uovr/image/upload/s--RMntAPd5--/f_auto/v1692426345/EOD2/dget-lookup-hindunilvr_storph.png)
