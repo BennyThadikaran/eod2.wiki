@@ -12,7 +12,7 @@ This tutorial divided into 4 parts
 - [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
 - [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
 - [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
-- Configuration
+- [Configuration](Configuration)
 
 ## Plotting a chart
 To plot a single chart, use the `--sym` option providing the symbol name. You can also provide multiple symbols but for now lets stick to one.
