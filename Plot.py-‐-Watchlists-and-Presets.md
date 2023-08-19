@@ -2,7 +2,7 @@ This is part 2 of the 4 part series on Plot.py. If you haven't read the previous
 - [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
 - [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
 - [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
-- Configuration
+- [Configuration](Configuration)
 
 So far we used `--sym` option with a single symbol. But we can provide multiple symbols as well.
 
@@ -130,3 +130,5 @@ py plot.py --ls
 # WatchLists: sectors
 # No Presets
 ```
+
+In the next section, we look at [Delivery Analysis using Plot.py and Dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
