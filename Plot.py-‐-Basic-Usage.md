@@ -126,7 +126,12 @@ If you prefer to save the charts to a file, you can do so with `--save` option.
 
 _The images are large so set your image viewer to resize to screen width._
 
-Play around with these options and familiarize yourself.
-You don't have to type all these options every time. I will show you an easier way in the next section.
+Play around with these options and familiarize yourself. If you forget any of the options or need a reminder, use `-h` or `--help` to display the help.
 
-Next we will work with [watchlists and presets](Plot.py-‐-Watchlists-and-Presets).
+`py plot.py -h`
+
+or
+
+`py plot.py --help`
+
+You don't have to type all these options every time. I will show you an easier way in the next section with [watchlists and presets](Plot.py-‐-Watchlists-and-Presets).
