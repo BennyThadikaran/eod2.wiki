@@ -101,3 +101,14 @@ To lookup data on individual stocks for the past several days, use `-l` or `--lo
 `py dget.py -l hindunilvr`
 
 ![output of py dget.py --lookup hindunilvr](https://res.cloudinary.com/doyu4uovr/image/upload/s--RMntAPd5--/f_auto/v1692426345/EOD2/dget-lookup-hindunilvr_storph.png)
+
+## Adding and removing watchlists with Dget.py
+Adding and removing watchlists works exactly the same as the options in plot.py
+
+To add a new watchlist, use `--watch-add` passing a watchlist name and filename. (File must exist in the `src/data` folder.)
+
+`py dget.py --watch-add mywatchlist mywatchlist.csv`
+
+To remove a watchlist, use `--watch-rm` passing the watchlist name.
+
+`py dget.py --watch-add mywatchlist`
