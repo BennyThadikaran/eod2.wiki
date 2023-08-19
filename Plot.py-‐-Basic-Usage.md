@@ -1,5 +1,13 @@
 Plot.py has been rewritten to provide improved, customizable charts and new indicators for analysis. It adds new visual tools for delivery analysis. It works like any command line application with options.
 
+Note: Plot.py requires the latest mplfinance version 0.12.10b0 or higher which provides support for labeling chart plots.
+
+If you havent updated yet, run: 
+
+```
+pip install -U mplfinance
+```
+
 This tutorial divided into 4 parts
 - [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
 - [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
