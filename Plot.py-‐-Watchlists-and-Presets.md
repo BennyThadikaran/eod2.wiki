@@ -4,8 +4,6 @@ This is part 2 of the 4 part series on Plot.py. If you haven't read the previous
 - [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
 - Configuration
 
-Make sure you read [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage) before reading this wiki.
-
 So far we used `--sym` option with a single symbol. But we can provide multiple symbols as well.
 
 ```py plot.py --sym tcs infy hcltech```
@@ -58,10 +56,10 @@ reliance
 tatamotors
 ```
 
-Use the `--watch-save` option passing the watchlist name and the filename
+Use the `--watch-add` option passing the watchlist name and the filename
 
 ```bash
-py plot.py --watch-save mylist mylist.csv
+py plot.py --watch-add mylist mylist.csv
 # Saved watchlist 'mylist' with value 'mylist.csv'
 ```
 
@@ -82,15 +80,15 @@ Now open `defs/user.json`.
 ```
 The `user.json` is used to override any default configuration. We will come to it later, for now all watchlists are stored in `WATCH`
 
-Using `--watch-save` on an existing watchlist will overwrite the filename.
+Using `--watch-add` on an existing watchlist will overwrite the filename.
 
 ## Organizing your watchlists
 
 If you have many watchlists in the data folder, you can organise them in folders. Just make sure to pass the filepath relative to the data folder
 
-`py plot.py --watch-save it sectors/it.csv`
+`py plot.py --watch-add it sectors/it.csv`
 
-`py plot.py --watch-save bank sectors/bank.csv`
+`py plot.py --watch-add bank sectors/bank.csv`
 
 ## Remove Watchlist
 
