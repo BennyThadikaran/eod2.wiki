@@ -1,3 +1,9 @@
+This tutorial divided into 4 sections
+- [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
+- [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
+- [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
+- Configuration
+
 ## Delivery Data
 
 When you purchase a share and hold it for the next day or for an indefinite period, we call it a delivery trade.
