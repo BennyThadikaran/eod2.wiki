@@ -18,7 +18,7 @@ This is reasonable behavior for 2-3 symbols but it's difficult to terminate the 
 
 If passing 5 or more symbols, the script implements a prompt interface between each chart.
 
-![plot.py prompt interface](https://res.cloudinary.com/doyu4uovr/image/upload/s--GlaYVxY6--/c_scale,f_auto,w_800/v1692265035/EOD2/plot_prompt_dmwsiv.png)
+![plot.py prompt interface](https://res.cloudinary.com/doyu4uovr/image/upload/s--7eK861EP--/c_scale,f_auto,w_800/v1692442900/EOD2/plot_prompt_lmtrca.png)
 
 The prompt accepts a single key input (No need to press `enter`):
 - n for next chart,
