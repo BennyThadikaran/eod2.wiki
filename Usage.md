@@ -42,11 +42,11 @@ py init.py -c
 # prints the current configuration and version
 ```
 
-Apart from init.py there are 2 other scripts:
+Apart from `init.py` there are 2 other scripts:
 - `plot.py` for plotting and visualizing stock charts
 - `dget.py` for delivery analysis
 
-You can read about their usage here:
+**You can read about their usage here:**
 - [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
 - [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
 - [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
