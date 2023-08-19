@@ -2,7 +2,11 @@ EOD2 provides a number of configuration options to customize the scripts to your
 
 All default configuration is stored in `defs/Config.py`. However its not advisable to directly edit this file. As any future updates will overwrite these changes.
 
-Instead you create a `user.json` file in the `src/defs` folder and make your changes there. If you been using the scripts regularly, you may already have a `user.json` file. Go ahead and edit this file in a notepad or your favorite text / code editor. If no `user.json` is found, go ahead and create the file yourself.
+Instead you create a `user.json` file in the `src/defs` folder and make your changes there.
+
+If you been using the scripts regularly, you may already have a `user.json` file. Open this file in a notepad or your favorite text / code editor.
+
+If no `user.json` is found, go ahead and create the file yourself.
 
 If you're not familiar with JSON, i recommend using a [Online JSON editor](https://jsoneditoronline.org/) to avoid errors.
 
@@ -24,10 +28,9 @@ To see if your configuration was applied, run `init.py` using the `-c` or `--con
 
 `py init.py -c`
 
+It will output the current configuration. You should find `PLOT_DAYS` and `PLOT_WEEKS` with the updated values.
 
-Most keys are simple `name: value` pairs.
-
-Numbers and `true` or `false` values don't need double quotation.
+If you face difficulties in configuration, raise an issue on this repo. I usually respond within a few hours or a day at most.
 
 ### Common config for `plot.py` and `dget.py`
 
@@ -50,8 +53,8 @@ DGET_AVG_DAYS | 60 | - | Length used to calculate delivery average and average q
 
 Attribute | Default Value | Argument option | Description
 ---|---|---|---
-PLOT_DAYS | 160 | --period | Number of daily candles to be plotted.
-PLOT_WEEKS | 140 | --period | Number of weekly candles to be plotted.
+PLOT_DAYS | 160 | --period | Number of daily candles to be plotted. Using --period option will override any changes in `user.json` or `Config.py`.
+PLOT_WEEKS | 140 | --period | Number of weekly candles to be plotted. Using --period option will override any changes in `user.json` or `Config.py`.
 PLOT_M_RS_LEN_D | 60 | - | SMA length to calculate Mansfield Relative Strength on daily timeframe.
 PLOT_M_RS_LEN_W | 52 | - | SMA length to calculate Mansfield Relative Strength on weekly timeframe.
 PLOT_RS_INDEX | `nifty 50` | - | Index used to calculate Dorsey and Mansfield Relative strength. Name must match filename in `eod2_data/daily` folder. See `eod2_data/sector_watchlist.csv` for a list of available indexes.
