@@ -18,19 +18,28 @@ Cleaning up files
 26 Aug 2022: Done
 ```
 
-EOD2 is designed to run fully automated. You must run `init.py` regularly to keep data up to date. (Ideally every day or at least on weekends)
+Run `init.py` regularly to keep data up to date. (every day or at least on weekends)
 
 You are better off letting your Operating system run the script automatically at a scheduled time.
 
-Below are links to instructions on scheduling the execution of the script. Make sure your computer is **switched On** during this period.
+Below are links to instructions on scheduling the execution of the script. Make sure to keep your computer **switched On** during this period.
 
 For Linux users: **[Automate eod2 using crontab](automate.md)**
 
 For Windows users: **[Automating Python Scripts Using Windows Task Scheduler ](https://www.shortautomaton.com/automating-python-scripts-using-windows-task-scheduler/)**
 
-`init.py` takes 2 arguments: 
+`init.py` takes three arguments:
+- `-h` or `--help` to print help on program usage.
 - `-v` or `--version` to print the current script version.
 - `-c` or `--config` to print the current configuration.
+
+> **Unfamiliar with command line options?**
+>
+> You can use either short options like -v or -c (always single characters with a single dash **`-`**) or
+>
+> long options like --version or --config (multiple characters double dash **`--`**)
+>
+> Use either one you're comfortable with.
 
 ```bash
 py init.py -v
@@ -42,7 +51,7 @@ py init.py -c
 # prints the current configuration and version
 ```
 
-Apart from `init.py`, there are 2 other scripts:
+Apart from `init.py`, there are two other scripts:
 - `plot.py` for plotting and visualizing stock charts
 - `dget.py` for delivery analysis
 
