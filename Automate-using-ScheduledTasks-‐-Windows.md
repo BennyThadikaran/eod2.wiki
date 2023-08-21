@@ -6,7 +6,7 @@ py init.py >> "$LOG_FILE" 2>&1
 ```
 The above script will run `py init.py` and save all output to `tasks.log` on your Desktop.
 
-### Create a task with [ScheduledTasks](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/?view=windowsserver2022-ps)
+### Create a task with [ScheduledTasks](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/?view=windowsserver2022-ps).
 
 Open the project folder in **` File Explorer `.** Press `ALT + f` to open the file menu. Press `r` to open **` PowerShell `** in the project folder.
 
