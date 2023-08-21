@@ -1,6 +1,6 @@
 All Commands assume you are running from the project's `src` folder.
 
-**To sync and download data unto the current date**
+**To sync and download data to the current date**
 
 `py init.py`
 
@@ -18,11 +18,11 @@ Cleaning up files
 26 Aug 2022: Done
 ```
 
-EOD2 is designed to run fully automated. You must run `init.py` regularly to keep data up to date. (Ideally everyday or at least on weekends)
+EOD2 is designed to run fully automated. You must run `init.py` regularly to keep data up to date. (Ideally every day or at least on weekends)
 
 You are better off letting your Operating system run the script automatically at a scheduled time.
 
-Below are links to instructions on scheduling execution of the script. Make sure your computer is **switched-On** during this period.
+Below are links to instructions on scheduling the execution of the script. Make sure your computer is **switched On** during this period.
 
 For Linux users: **[Automate eod2 using crontab](automate.md)**
 
@@ -42,7 +42,7 @@ py init.py -c
 # prints the current configuration and version
 ```
 
-Apart from `init.py` there are 2 other scripts:
+Apart from `init.py`, there are 2 other scripts:
 - `plot.py` for plotting and visualizing stock charts
 - `dget.py` for delivery analysis
 
