@@ -1,18 +1,18 @@
 EOD2 requires Python 3 (version 3.7 or greater) and pip3.
 
-Git users can see instructions at the bottom. Its not the typical git clone, so read carefully.
+Git users can see instructions at the bottom. It's not the typical git clone, so read carefully.
 
-`Pandas` and `Requests` are the primary dependencies. **Mplfinance is optional but recommended.** Mplfinance is required for running plot.py, which provides all the analysis and visualization tools to study the market data. Instruction below will setup everything for you.
+`Pandas` and `Requests` are the primary dependencies. **Mplfinance is optional but recommended.** Mplfinance is required for running plot.py, which provides all the analysis and visualization tools to study the market data.
 
 `src/eod2_data` folder contains all the stock data in `daily` and `delivery` folders.
 
-**_Important: Make sure to read the wiki on Usage. Please raise an issue if you have any difficulty is installing or using my scripts. I respond to all issues and questions_ :relaxed:**
+**_Important: Make sure to read the wiki on Usage. Please raise an issue if you have any difficulty installing or using my scripts. I respond to all issues and questions_ :relaxed:**
 
-## For Non Git Users
+## For Non-Git Users
 
 Download the zip file for this repository and extract the contents.
 
-Open the project folder in `File Explorer` and press `ALT + f` to open file menu and press `r` to open `PowerShell` in the project folder.
+Open the project folder in `File Explorer` and press `ALT + f` to open the file menu and press `r` to open `PowerShell` in the project folder.
 
 Copy-paste the below commands into `PowerShell`
 
@@ -30,9 +30,9 @@ Run `setup.py` to download and extract the `eod2_data` folder. This folder conta
 py setup.py
 ```
 
-### Sync latest Stock data
+### Sync the latest Stock data
 
-Switch to `src` folder and run `init.py` to get updated with the latest data.
+Switch to the `src` folder and run `init.py` to get updated with the latest data.
 
 ```bash
 cd src\
@@ -55,9 +55,9 @@ git clone --recurse-submodules https://github.com/BennyThadikaran/eod2.git
 pip install -r requirements.txt
 ```
 
-### Sync latest Stock data
+### Sync the latest Stock data
 
-Switch to `src` folder and run `init.py` to get the latest data.
+Switch to the `src` folder and run `init.py` to get the latest data.
 
 ```bash
 cd src\
