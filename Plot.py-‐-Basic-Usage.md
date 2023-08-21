@@ -1,21 +1,21 @@
-Plot.py has been rewritten to provide improved, customizable charts and new indicators for analysis. It adds new visual tools for delivery analysis. It works like any command line application with options.
+Plot.py provides improved, customizable charts and new indicators for analysis. It adds new visual tools for delivery analysis. It works like any command line application with options.
 
-Note: Plot.py requires the latest mplfinance version 0.12.10b0 or higher which provides support for labeling chart plots.
+Note: Plot.py requires the **_mplfinance_** version 0.12.10b0 or higher.
 
-If you havent updated yet, run: 
+If you haven't updated yet, run: 
 
 ```
 pip install -U mplfinance
 ```
 
-This tutorial divided into 4 parts
+This tutorial divided into four parts
 - [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
 - [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
 - [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
 - [Configuration](Configuration)
 
 ## Plotting a chart
-To plot a single chart, use the `--sym` option providing the symbol name. You can also provide multiple symbols but for now lets stick to one.
+To plot a single chart, use the `--sym` option providing the symbol name. You can also pass multiple symbols, but for now lets stick to one.
 
 ```py plot.py --sym tcs```
 
@@ -28,9 +28,9 @@ By default, plot.py uses the daily timeframe. To display weekly timeframe charts
 ```py plot.py --sym tcs --tf weekly```
 
 ## Study Charts from specific dates
-Its 17th Aug 2023 today, if i want to study charts from 17th March 2023; i can use `--date` option passing the date in ISO format (YYYY-MM-DD)
+Its 17th Aug 2023 today, to study charts from 17th March 2023; i can use `--date` option passing the date in ISO format (YYYY-MM-DD)
 
-This is useful to study charts during specific periods without future bias.
+Use it to study charts during specific periods without future bias.
 
 ```py plot.py --sym 'nifty 50' --date 2023-03-17```
 
@@ -48,15 +48,15 @@ To add volume, use `-v` or `--volume`
 
 ### Moving Averages
 
-To add **Simple moving average** to the chart, use `--sma`.
+To add **Simple moving average (SMA)** to the chart, use `--sma`.
 
 ```py plot.py --sym icicibank --sma 50```
 
-To add **Exponential moving average**, use `--ema`.
+To add **Exponential moving average (EMA)**, use `--ema`.
 
 ```py plot.py --sym icicibank --ema 30```
 
-> EMA is calculated exactly the same as TradingView. (Switch on adjusted prices to compare)
+> EMA calculation is exactly the same as TradingView. (Switch on adjusted prices to compare)
 
 To add multiple moving averages, use space separated values.
 
@@ -64,11 +64,11 @@ To add multiple moving averages, use space separated values.
 
 ![Icicibank chart with 50, 100 and 200 sma](https://res.cloudinary.com/doyu4uovr/image/upload/s--Pkmp5Ga---/c_scale,f_auto,w_800/v1692096798/EOD2/icicibank-sma_fwisjo.png)
 
-### Dorsey Relative Strength
+### Dorsey Relative Strength (RS)
 
-This is calculated by dividing the stock closing price by the index closing price. It uses 'Nifty 50' by default but can be configured to use any index.
+To calculate it, divide the stock closing price by the index closing price. It uses `Nifty 50` by default, but is configurable to use any index.
 
-A rising RS indicates the stock is outperforming the index and vice versa. You can read this excellent article on [Dorsey Relative Strength - chartmill.com](https://www.chartmill.com/documentation/technical-analysis/indicators/34-Dorsey-Relative-Strength) for more info.
+A rising RS indicates the stock is outperforming the index and vice versa. You can read this excellent article on [Dorsey Relative Strength - chartmill.com](https://www.chartmill.com/documentation/technical-analysis/indicators/34-Dorsey-Relative-Strength).
 
 To add this indicator to chart, use `--rs` option
 
@@ -80,15 +80,17 @@ To add this indicator to chart, use `--rs` option
 
 I read about this indicator in Stan Weinstein's book 'Secrets For Profiting in Bull and Bear Markets'. I highly recommend you to read the book.
 
-The Manfeild Relative Strength (MRS) is calculated by dividing the regular RS by its 52 period moving average.
+**NOTE:** _**MRS uses SMA period of 52 weeks on Weekly and 60 days on Daily charts**_. Both are configurable.
 
-MRS = ( RS / SMA(RS, 52) - 1 ) * 100
+To calculate, divide the regular RS by its 52 period moving average.
 
-This essentially compares the RS to its 52 period moving average. The MRS value less than 0, indicates the RS line is below the moving average and vice versa.  
+$$ MRS = \left(\left( RS \over SMA(RS, 52) \right) - 1\right) * 100 $$
 
-> An RS line along with a moving average of RS line would display the same information as MRS.
+It essentially compares the RS to its 52 period moving average. The MRS value less than zero, indicates the RS line is below the moving average and vice versa.
 
-You can read more on [Manfeild Relative Strength - chartmill.com](https://www.chartmill.com/documentation/technical-analysis/indicators/35-Mansfield-Relative-Strength). Also read Stan Weinstein's book which provides numerous examples on using this indicator.
+> An RS line with a moving average of RS line would display the same information as MRS.
+
+You can read more on [Manfeild Relative Strength - chartmill.com](https://www.chartmill.com/documentation/technical-analysis/indicators/35-Mansfield-Relative-Strength). Also read Stan Weinstein's book for numerous examples on using this indicator.
 
 To add this indicator to chart, use `--m-rs` option. It is best used with the weekly chart.
 
@@ -101,8 +103,6 @@ To add this indicator to chart, use `--m-rs` option. It is best used with the we
 
 Notice the helpful zero line (dashed line) on the indicator in the chart above.
 
-By default, MRS uses **52 on weekly and 60 on daily to calculate moving average.** Both are configurable.
-
 **To replicate the charts from Stan Weinstein's book, see below**
 
 ```py plot.py --sym tcs --tf weekly -v --m-rs --sma 30```
@@ -112,16 +112,17 @@ By default, MRS uses **52 on weekly and 60 on daily to calculate moving average.
 ### Support and Resistance
 We can plot support and resistance lines on chart with the `--snr` option.
 
-- A resistance level is marked when, 2 candles with successive highs are followed by 2 candles with successive lows.
-- A support level is marked when, 2 candles with successive lows are followed by 2 candles with successive highs.
+It looks for:
+- two successive highs, followed by two successive lows for resistance.
+- two successive lows, followed by two successive highs for support.
 
-To simplify, its a 4 bar V shaped price rejection. It's not perfect but does its job reasonably well. See the chart below.
+To simplify, its a 4 bar price rejection. It's not perfect, but works reasonably well. See the chart below.
 
 ![Ratnamani weekly chart with support and resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--Q4wvVeE0--/c_scale,f_auto,w_800/v1692098752/EOD2/ratnamani-weekly-snr_qyjrxe.png)
 
 ## Limiting Number of Candles plotted
 
-By default, plot.py will plot 160 candles on daily and 140 candles on weekly. This is configurable but you can also use the `--period` passing an integer for the number of candles.
+By default, plot.py will plot 160 candles on daily and 140 candles on weekly. You can configure it or use the `--period` passing an integer for the number of candles.
 
 ```py plot.py --sym apollotyre --period 60```
 
@@ -132,9 +133,9 @@ The chart window provides many features like displaying candle values, dates etc
 
 If you prefer to save the charts to a file, you can do so with `--save` option.
 
-_The images are large so set your image viewer to resize to screen width._
+_The images are large, so set your image viewer to resize to screen width._
 
-Play around with these options and familiarize yourself. If you forget any of the options or need a reminder, use `-h` or `--help` to display the help.
+Play around with these options and familiarize yourself. If you forget any options or need a reminder, use `-h` or `--help` to display the help.
 
 `py plot.py -h`
 
@@ -142,4 +143,4 @@ or
 
 `py plot.py --help`
 
-You don't have to type all these options every time. I will show you an easier way in the next section with [watchlists and presets](Plot.py-‐-Watchlists-and-Presets).
+You don't have to type all these options every time. In the next section, I'll show the easier way with [watchlists and presets](Plot.py-‐-Watchlists-and-Presets).
