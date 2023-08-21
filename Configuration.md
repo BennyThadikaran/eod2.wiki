@@ -64,7 +64,7 @@ PLOT_WEEKS | 140 | --period | Number of weekly candles to plot. Use the `--perio
 PLOT_M_RS_LEN_D | 60 | - | SMA length to calculate Mansfield Relative Strength on the daily timeframe.
 PLOT_M_RS_LEN_W | 52 | - | SMA length to calculate Mansfield Relative Strength on a weekly timeframe.
 PLOT_RS_INDEX | `nifty 50` | - | Index used to calculate Dorsey and Mansfield Relative strength. The Index Name must match the filename in the `eod2_data/daily` folder. See `eod2_data/sector_watchlist.csv` for a list of available indexes.
-PLOT_SIZE | Screen size in inches derived from `tkinter` module | - | Image dimensions when chart are saved to file using `--save` option. The value must be a list containing width and height in inches. Example [16, 9]. Use it if the saved image has a lot of whitespace around the chart.
+PLOT_SIZE | Screen size in inches derived from `tkinter` module | - | Image dimensions when saving charts to file using --save option. The value must be a list containing width and height in inches. Example [16, 9]. Use it if the saved image has a lot of whitespace around the chart.
 
 ### `plot.py` chart theme and colors
 
