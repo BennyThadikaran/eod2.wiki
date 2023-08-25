@@ -19,7 +19,7 @@ To plot a single chart, use the `--sym` option providing the symbol name. You ca
 
 ```py plot.py --sym tcs```
 
-![TCS basic chart](https://res.cloudinary.com/doyu4uovr/image/upload/s--QXtRdEkQ--/c_scale,f_auto,w_800/v1692094406/EOD2/plot-tcs-basic_h7uksp.png)
+![TCS basic chart](https://res.cloudinary.com/doyu4uovr/image/upload/s--y7LOtZug--/c_scale,f_auto,w_800/v1692989374/EOD2/plot-tcs-basic_of7vn3.png)
 
 Press 'q' to quit the chart. [See Matplotlib keyboard shortcuts](https://matplotlib.org/stable/users/explain/interactive.html#navigation-keyboard-shortcuts)
 
@@ -34,7 +34,7 @@ Use it to study charts during specific periods without future bias.
 
 ```py plot.py --sym 'nifty 50' --date 2023-03-17```
 
-![Nifty 50 chart on 17 March 2023](https://res.cloudinary.com/doyu4uovr/image/upload/s--nxsEG6N---/c_scale,f_auto,w_800/v1692262430/EOD2/nifty50-2023-03-17_g4vmch.png)
+![Nifty 50 chart on 17 March 2023](https://res.cloudinary.com/doyu4uovr/image/upload/s--WGGrEC6R--/c_scale,f_auto,w_800/v1692989374/EOD2/nifty-50-2023-03-17_kqcqr8.png)
 
 ## Chart Indicators
 
@@ -44,7 +44,7 @@ To add volume, use `-v` or `--volume`
 
 ```py plot.py --sym sunpharma -v```
 
-![Sunpharma chart with volume](https://res.cloudinary.com/doyu4uovr/image/upload/s---p2xfS4d--/c_scale,f_auto,w_800/v1692094406/EOD2/plot-sunpharma-volume_vilm9x.png)
+![Sunpharma chart with volume](https://res.cloudinary.com/doyu4uovr/image/upload/s--Ty9erljn--/c_scale,f_auto,w_800/v1692989374/EOD2/plot-sunpharma-volume_bmxbwl.png)
 
 ### Moving Averages
 
@@ -62,7 +62,7 @@ To add multiple moving averages, use space separated values.
 
 ```py plot.py --sym icicibank --sma 50 100 200```
 
-![Icicibank chart with 50, 100 and 200 sma](https://res.cloudinary.com/doyu4uovr/image/upload/s--Pkmp5Ga---/c_scale,f_auto,w_800/v1692096798/EOD2/icicibank-sma_fwisjo.png)
+![Icicibank chart with 50, 100 and 200 sma](https://res.cloudinary.com/doyu4uovr/image/upload/s--6weo3fOf--/c_scale,f_auto,w_800/v1692989375/EOD2/icicibank-sma_ibbufh.png)
 
 ### Dorsey Relative Strength (RS)
 
@@ -74,7 +74,7 @@ To add this indicator to chart, use `--rs` option
 
 ```py plot.py --sym escorts --rs```
 
-![Escorts chart with Dorsey Relative strength indicator](https://res.cloudinary.com/doyu4uovr/image/upload/s--0hay5nIL--/c_scale,f_auto,w_800/v1692094406/EOD2/escorts-rs_yvlomr.png)
+![Escorts chart with Dorsey Relative strength indicator](https://res.cloudinary.com/doyu4uovr/image/upload/s--wDOmbaem--/c_scale,f_auto,w_800/v1692989374/EOD2/escorts-rs_yavwlv.png)
 
 ### Manfeild Relative Strength
 
@@ -99,7 +99,7 @@ To add this indicator to chart, use `--m-rs` option. It is best used with the we
 >
 > Other examples would be 'nifty 50', 'il&fseng'.
 
-![M&M weekly chart with Manfield relative strength indicator](https://res.cloudinary.com/doyu4uovr/image/upload/s--C4VeikN8--/c_scale,f_auto,w_800/v1692094406/EOD2/m_m-weekly-mrs_paiiq4.png)
+![M&M weekly chart with Manfield relative strength indicator](https://res.cloudinary.com/doyu4uovr/image/upload/s--RujzNKO6--/c_scale,f_auto,w_800/v1692989767/EOD2/m_m-weekly-mrs_c6ur2p.png)
 
 Notice the helpful zero line (dashed line) on the indicator in the chart above.
 
@@ -117,6 +117,8 @@ It looks for:
 - two successive lows, followed by two successive highs for support.
 
 To simplify, its a 4 bar price rejection. It's not perfect, but works reasonably well. See the chart below.
+
+`py plot.py --sym ratnamani --tf weekly --snr`
 
 ![Ratnamani weekly chart with support and resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--Q4wvVeE0--/c_scale,f_auto,w_800/v1692098752/EOD2/ratnamani-weekly-snr_qyjrxe.png)
 
