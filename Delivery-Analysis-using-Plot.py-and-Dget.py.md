@@ -47,7 +47,7 @@ Use the `--dlv` option to plot delivery data on a chart
 
 Above i have called for Glenmark delivery chart upto 23rd May 2023 and plotting 115 candles (so we can see the finer details :sunglasses:)
 
-![Glenmark Delivery mode chart 23 May 2023](https://res.cloudinary.com/doyu4uovr/image/upload/s--knbRWhva--/c_scale,f_auto,w_800/v1692361362/EOD2/glenmark-delivery-mode_n2zd3o.png)
+![Glenmark Delivery mode chart 23 May 2023](https://res.cloudinary.com/doyu4uovr/image/upload/s--ouc0zXcF--/c_scale,f_auto,w_800/v1692990771/EOD2/glenmark-vol-sma-snr-dlv_vdz7ji.png)
 
 [Click here for a larger image](https://res.cloudinary.com/doyu4uovr/image/upload/s--X2WCfMIa--/f_auto/v1692361362/EOD2/glenmark-delivery-mode_n2zd3o.png)
 
