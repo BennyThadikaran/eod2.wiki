@@ -1,3 +1,5 @@
+_**25th Aug 2023: Sleeker Datetime ticker. Hovering over bars displays a nicely formatted OHCLV data in top right corner of Chart.**_
+
 **_19th Aug 2023: Major update to `plot.py` and `dget.py`, minor changes in `init.py`_**
    - Rewrite of `plot.py` with improved chart features, indicators, and multiple options and configurations.
    - A new delivery mode is available in `plot.py` to visualize the NSE delivery data.
