@@ -47,9 +47,9 @@ Use the `--dlv` option to plot delivery data on a chart
 
 Above i have called for Glenmark delivery chart upto 23rd May 2023 and plotting 115 candles (so we can see the finer details :sunglasses:)
 
-![Glenmark Delivery mode chart 23 May 2023](https://res.cloudinary.com/doyu4uovr/image/upload/s--ouc0zXcF--/c_scale,f_auto,w_800/v1692990771/EOD2/glenmark-vol-sma-snr-dlv_vdz7ji.png)
+![Glenmark Delivery mode chart 23 May 2023](https://res.cloudinary.com/doyu4uovr/image/upload/s--x7W48Hdi--/c_scale,f_auto,w_800/v1692988193/EOD2/glenmark-delivery-mode_kebcb7.png)
 
-[Click here for a larger image](https://res.cloudinary.com/doyu4uovr/image/upload/s--X2WCfMIa--/f_auto/v1692361362/EOD2/glenmark-delivery-mode_n2zd3o.png)
+[Click here for a larger image](https://res.cloudinary.com/doyu4uovr/image/upload/s--bKLiYWkM--/f_auto/v1692988193/EOD2/glenmark-delivery-mode_kebcb7.png)
 
 Dividing the delivery data with its moving average (Default 60) give us a multiple of the moving average.
 A delivery multiple above 1 is above average delivery and vice versa.
@@ -82,9 +82,9 @@ I've personally like to combine volume, support resistance lines along with 50 a
 
 Going back to Glenmark chart from 23rd May 2023; i added volume, support & resistance lines and sma.
 
-![Glenmark chart from 23 May 2023 with volume, sma and suport & resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--N6dFaMJX--/c_scale,f_auto,w_800/v1692369947/EOD2/glenmark-vol-sma-snr-dlv_y2fakt.png)
+![Glenmark chart from 23 May 2023 with volume, sma and suport & resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--ouc0zXcF--/c_scale,f_auto,w_800/v1692990771/EOD2/glenmark-vol-sma-snr-dlv_vdz7ji.png)
 
-[Click here for larger image](https://res.cloudinary.com/doyu4uovr/image/upload/s--BLR2iKL9--/f_auto/v1692369947/EOD2/glenmark-vol-sma-snr-dlv_y2fakt.png)
+[Click here for larger image](https://res.cloudinary.com/doyu4uovr/image/upload/s--k-jFBlF---/f_auto/v1692990771/EOD2/glenmark-vol-sma-snr-dlv_vdz7ji.png)
 
 ## Dget.py
 
