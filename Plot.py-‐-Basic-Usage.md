@@ -107,7 +107,7 @@ Notice the helpful zero line (dashed line) on the indicator in the chart above.
 
 ```py plot.py --sym tcs --tf weekly -v --m-rs --sma 30```
 
-![TCS weekly chart with 30 Week MA, Manfield RS and volume](https://res.cloudinary.com/doyu4uovr/image/upload/s--8i_eMc1u--/c_scale,f_auto,w_800/v1692094407/EOD2/tcs-weekly-stan_pxs8bv.png)
+![TCS weekly chart with 30 Week MA, Manfield RS and volume](https://res.cloudinary.com/doyu4uovr/image/upload/s--3hTZGzOB--/c_scale,f_auto,w_800/v1692987992/EOD2/tcs-weekly-stan_unvmgu.png)
 
 ### Support and Resistance
 We can plot support and resistance lines on chart with the `--snr` option.
@@ -120,7 +120,7 @@ To simplify, its a 4 bar price rejection. It's not perfect, but works reasonably
 
 `py plot.py --sym ratnamani --tf weekly --snr`
 
-![Ratnamani weekly chart with support and resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--Q4wvVeE0--/c_scale,f_auto,w_800/v1692098752/EOD2/ratnamani-weekly-snr_qyjrxe.png)
+![Ratnamani weekly chart with support and resistance](https://res.cloudinary.com/doyu4uovr/image/upload/s--Y4Cre1Rw--/c_scale,f_auto,w_800/v1692990358/EOD2/ratnamani-weekly-snr_mgyre5.png)
 
 ## Limiting Number of Candles plotted
 
