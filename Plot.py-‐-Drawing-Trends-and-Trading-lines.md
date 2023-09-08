@@ -74,3 +74,5 @@ All chart drawings are saved to file and reloaded anytime the chart is loaded. T
 Chart drawings are specific to the timeframe. For example, drawings on weekly timeframe cannot be displayed on daily timeframe. This may change in the future.
 
 For the most part, I have taken great care to ensure stability of all features. There are a few quirks. which will be addressed in future updates.
+
+In the next section, we will look at [Delivery analysis](Delivery-Analysis-using-Plot.py-and-Dget.py)
