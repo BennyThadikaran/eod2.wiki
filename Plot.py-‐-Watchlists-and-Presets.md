@@ -8,23 +8,15 @@ So far we used `--sym` option with a single symbol. But we can pass multiple sym
 
 ```py plot.py --sym tcs infy hcltech```
 
-The script will loop through each of the charts. Quit a figure chart, and the next pops up.
+The first chart will be displayed.
 
-It is reasonable behavior for 2-3 symbols, but it's difficult to terminate the script when there are 50+ symbols to loop through.
+To switch to the next chart, press 'n' on the keyboard.
 
-## Prompt interface
+To switch to the previous chart, press 'p' on the keyboard.
 
-If passing five or more symbols, the script implements a prompt interface between each chart.
+Press 'q' to quit the chart at any time. To display the keyboard and mouse controls, press 'h'. 
 
-![plot.py prompt interface](https://res.cloudinary.com/doyu4uovr/image/upload/s--7eK861EP--/c_scale,f_auto,w_800/v1692442900/EOD2/plot_prompt_lmtrca.png)
-
-The prompt accepts a single key input (No need to press `enter`):
-- `n` for next chart,
-- `p` for previous chart,
-- `c` to replot the current chart and
-- `q` to quit
-
-You are also shown your current progress through the symbols.
+**The old prompt interface has been disabled.**
 
 ## Resume a watchlist
 When using a watchlist, quitting plot.py prompt using `q` saves your progress. 
