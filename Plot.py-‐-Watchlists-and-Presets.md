@@ -124,4 +124,4 @@ py plot.py --ls
 # No Presets
 ```
 
-In the next section, we look at [Delivery Analysis using Plot.py and Dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
+In the next section, we look at [drawing trend and trading lines](Plot.py-‐-Drawing-Trends-and-Trading-lines)
