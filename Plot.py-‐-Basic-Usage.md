@@ -8,9 +8,10 @@ If you haven't updated yet, run:
 pip install -U mplfinance
 ```
 
-This tutorial divided into four parts
+This tutorial divided into five parts
 - [Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)
 - [Plot.py - Watchlists and Presets](Plot.py-‐-Watchlists-and-Presets)
+- [Plot.py - Drawing Trends and Trading lines](Plot.py-‐-Drawing-Trends-and-Trading-lines)
 - [Delivery Analysis - Using plot.py and dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)
 - [Configuration](Configuration)
 
