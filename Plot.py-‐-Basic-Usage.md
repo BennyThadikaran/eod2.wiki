@@ -21,14 +21,16 @@ To plot a single chart, use the `--sym` option providing the symbol name. You ca
 
 ![TCS basic chart](https://res.cloudinary.com/doyu4uovr/image/upload/s--y7LOtZug--/c_scale,f_auto,w_800/v1692989374/EOD2/plot-tcs-basic_of7vn3.png)
 
-Press 'q' to quit the chart. [See Matplotlib keyboard shortcuts](https://matplotlib.org/stable/users/explain/interactive.html#navigation-keyboard-shortcuts)
+Press 'h' will display help with keyboard and mouse controls.
+
+Press 'q' to quit the chart. There are additional keyboard controls provided by Matplotlib. [See Matplotlib keyboard shortcuts](https://matplotlib.org/stable/users/explain/interactive.html#navigation-keyboard-shortcuts)
 
 By default, plot.py uses the daily timeframe. To display weekly timeframe charts, use `--tf` option passing the 'weekly' argument.
 
 ```py plot.py --sym tcs --tf weekly```
 
 ## Study Charts from specific dates
-Its 17th Aug 2023 today, to study charts from 17th March 2023; i can use `--date` option passing the date in ISO format (YYYY-MM-DD)
+Its `17th Aug 2023` today, to study charts from `17th March 2023`; use `--date` option passing the date in ISO format (YYYY-MM-DD)
 
 Use it to study charts during specific periods without future bias.
 
@@ -58,7 +60,11 @@ To add **Exponential moving average (EMA)**, use `--ema`.
 
 > EMA calculation is exactly the same as TradingView. (Switch on adjusted prices to compare)
 
-To add multiple moving averages, use space separated values.
+To add **Simple moving average (SMA) of Volume**, use `--vol-sma`.
+
+```py plot.py --sym icicibank --vol-sma 30```
+
+To add **multiple moving averages**, use space separated values.
 
 ```py plot.py --sym icicibank --sma 50 100 200```
 
