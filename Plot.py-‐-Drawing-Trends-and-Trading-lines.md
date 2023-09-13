@@ -32,18 +32,14 @@ It can be disabled via user configuration.
 
 **Left mouse click** above a candle high to draw a horizontal line at the high price of that candle. The line is drawn across the entire x-axis.
 
-You can similarly draw lines at the low of the candle. See [magnet mode for details](#magnet-mode)
+You can similarly draw lines at the low of the candle. See [magnet mode for details](#magnet-mode). This is same as Horizontal line in TradingView.
 
 ![Natcopharm daily chart with horizontal line drawn across x-axis](https://res.cloudinary.com/doyu4uovr/image/upload/s--NEb8M8LZ--/c_scale,f_auto,w_800/v1694153022/EOD2/natcopharm_d_axhlines_evcclh.png)
 
 ## Arbitrary segment lines (aline)
-Hold the **control** key and **left mouse click** any 2 points on the chart, to draw a segment.
+Hold the **control** key and **left mouse click** any 2 points on the chart, to draw a segment. While holding the control key, click another point on the chart, to draw a new segment from the previous line ending to the new mouse click point.
 
-1. Hold the `control` key
-2. Click below the low of a candle. (The `DRAW MODE` in the top right corner will switch to `LINE MODE`)
-3. Click above the high of another candle. A line is drawn connecting the low and high of the candles.
-4. Continue holding the `control` key and click points of the chart to draw a connecting line from previous lines endpoint.
-5. Release the `control` key to get back to drawing mode.
+You can draw a series of connecting lines while holding the control key and clicking various points on the chart.
 
 ![Techm daily chart with connecting line segments](https://res.cloudinary.com/doyu4uovr/image/upload/s--CLDUgy1S--/c_scale,f_auto,w_800/v1694154391/EOD2/techm_d_alines_efgxac.png)
 
@@ -52,6 +48,8 @@ Hold the **control** key and **left mouse click** any 2 points on the chart, to 
 Holding the **control + shift** key, **left mouse click** on the chart to fix the price level and a second click to mark the line ending. Repeat the mouse click sequence to draw more lines or release the `control + shift` key to complete.
 
 First click marks the horizontal price level. Second click marks the line ending.
+
+To draw a **horizontal ray**, extending to the end on the x-axis, release the `control + shift` after the first left mouse click. This is same as Horizontal ray in TradingView.
 
 ![Natcopharm daily chart with horizontal line segments](https://res.cloudinary.com/doyu4uovr/image/upload/s--t0sFxIP6--/c_scale,f_auto,w_800/v1694155820/EOD2/natcopharm_d_hlines_sm22xd.png)
 
@@ -69,10 +67,10 @@ Hold the **shift** key and **left mouse click** any two points to draw a trend l
 
 ## Final Note
 
-All chart drawings are saved to file and reloaded anytime the chart is loaded. These are saved in `src/data/lines`
+Plot.py does not aim to replace professional charting packages. It provides a basic set of drawing features that should suit the needs of most investors and traders.
+
+All chart drawings are saved to file and reloaded anytime the chart is loaded. These are saved in `src/data/lines` in python pickle format.
 
 Chart drawings are specific to the timeframe. For example, drawings on weekly timeframe cannot be displayed on daily timeframe. This may change in the future.
-
-For the most part, I have taken great care to ensure stability of all features. There are a few quirks. which will be addressed in future updates.
 
 In the next section, we will look at [Delivery analysis](Delivery-Analysis-using-Plot.py-and-Dget.py)
