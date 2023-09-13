@@ -10,7 +10,7 @@ Plot.py provides mouse and keyboard interaction for drawing various trading line
 
 To prevent conflict with existing keybindings, plot.py uses a `draw mode`, which enables the drawing features.
 
-To toggle draw mode, press 'd'. When enabled, you are notified in the top right corner of the figure chart.
+**To toggle draw mode**, press 'd'. When enabled, you are notified in the top right corner of the figure chart.
 
 _**All instructions below assume you are in draw mode.**_
 
