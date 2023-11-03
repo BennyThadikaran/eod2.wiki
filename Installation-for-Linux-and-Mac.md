@@ -1,4 +1,4 @@
-**EOD2 requires Python 3 (version 3.7 or greater) and pip3.**
+**EOD2 requires Python 3 (version 3.10 or greater) and pip3.**
 
 Git users can see instructions at the bottom. Its not the typical git clone, so read carefully.
 
