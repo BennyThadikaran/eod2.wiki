@@ -4,7 +4,7 @@ Git users can see instructions at the bottom. Its not the typical git clone, so 
 
 `Pandas` and `Requests` are the primary dependencies. **_Mplfinance_ is optional but recommended**. _Mplfinance_ required for running `plot.py`, which provides all the analysis and visualization tools to study the market data. Instruction below will setup everything for you.
 
-`src/eod2_data` folder contains all the stock data in `daily` and `delivery` folders.
+`src/eod2_data` folder contains all the stock data in `daily` folder.
 
 **_Important: Make sure to read the wiki on Usage. Please raise an issue if you have difficulty installing or using my scripts. I respond to all issues and questions_ :relaxed:**
 
