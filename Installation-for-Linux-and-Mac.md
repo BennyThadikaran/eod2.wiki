@@ -2,11 +2,9 @@
 
 Git users can see instructions at the bottom. Its not the typical git clone, so read carefully.
 
-`Pandas` and `Requests` are the primary dependencies. **_Mplfinance_ is optional but recommended**. _Mplfinance_ required for running `plot.py`, which provides all the analysis and visualization tools to study the market data. Instruction below will setup everything for you.
-
 `src/eod2_data` folder contains all the stock data in `daily` folder.
 
-**_Important: Make sure to read the wiki on Usage. Please raise an issue if you have difficulty installing or using my scripts. I respond to all issues and questions_ :relaxed:**
+**IMPORTANT**: _Make sure to read the wiki on Usage. Please raise an issue if you have difficulty installing or using my scripts. I respond to all issues and questions_ :relaxed:
 
 ## For Non Git Users
 
@@ -60,4 +58,24 @@ Run `src/init.py` to get the latest data.
 python3 src/init.py
 ```
 
-To update the latest code changes without affecting `eod2_data` folder, run `git pull` from the project root folder.
+## Updating the GIT repo
+
+New features, bugfixes and code improvements are regularly posted to the repo. 
+
+1. `cd` into your eod2 folder.
+2. Run `git pull` to update your code.
+3. Install all dependencies with `pip install -r requirements.txt`.
+
+This will not update `src/eod2_data` folder.
+
+## Update `eod2_data` folder
+
+`cd` into your `src/eod2_data` folder and run the below commands.
+
+```bash
+git reset --hard HEAD
+git clean -f
+git pull
+```
+
+Finally run `init.py` to sync the data.
