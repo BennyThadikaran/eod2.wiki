@@ -81,7 +81,7 @@ PLOT_DLV_L2_COLOR | `darkorange` | - | Delivery mode L2 bar color
 PLOT_DLV_L3_COLOR | `royalblue` | - | Delivery mode L3 bar color
 PLOT_DLV_DEFAULT_COLOR | `darkgrey` | - | Delivery mode default color
 
-Other configurations
+### Other configurations
 Attribute | Default Value | Argument option | Description
 ---|---|---|---
 AMIBROKER | `false` | - | If `true`, converts bhavcopy to Amibroker format on data sync and saves it to `src/eod2_data/amibroker/`. Data has no adjustment for splits and bonuses.
