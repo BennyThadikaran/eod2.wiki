@@ -6,21 +6,21 @@ Git users can see instructions at the bottom. It's not the typical git clone, so
 
 **IMPORTANT**: _Make sure to read the wiki on Usage. Please raise an issue if you have any difficulty installing or using my scripts. I respond to all issues and questions_ :relaxed:
 
-## For Non-Git Users
+## For Non-Git Users ([Git instructions below](#for-git-users))
 
-Download the zip file for this repository and extract the contents.
+### 1. Download the zip file for this repository and extract the contents.
 
 Open the project folder in `File Explorer` and press `ALT + f` to open the file menu and press `r` to open `PowerShell` in the project folder.
 
 Copy-paste the below commands into `PowerShell`
 
-### Install the dependencies using pip3.
+### 2. Install the dependencies using pip3.
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Download eod2_data
+### 3. Download eod2_data
 
 Run `setup.py` to download and extract the `eod2_data` folder. This folder contains all the stock data in `daily` and `delivery` folders
 
@@ -28,7 +28,7 @@ Run `setup.py` to download and extract the `eod2_data` folder. This folder conta
 py setup.py
 ```
 
-### Sync the latest Stock data
+### 4. Sync the latest Stock data
 
 Switch to the `src` folder and run `init.py` to get updated with the latest data.
 
@@ -39,7 +39,7 @@ py init.py
 
 ## For Git users
 
-To clone the repo and the `eod2_data` submodule
+### 1. To clone the repo and the `eod2_data` submodule
 
 ```bash
 git clone --recurse-submodules https://github.com/BennyThadikaran/eod2.git
@@ -47,13 +47,13 @@ git clone --recurse-submodules https://github.com/BennyThadikaran/eod2.git
 
 > If you cloned the repo without `--recurse-submodules` and the eod2_data folder is empty, run `git submodule update --init` to resolve.
 
-### Install Dependencies with pip3
+### 2. Install Dependencies with pip3
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Sync the latest Stock data
+### 3. Sync the latest Stock data
 
 Switch to the `src` folder and run `init.py` to get the latest data.
 
