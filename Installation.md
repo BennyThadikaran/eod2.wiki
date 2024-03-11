@@ -1,42 +1,43 @@
-**EOD2 requires Python 3 (version 3.10 or greater) and pip3.**
-
-Git users can see instructions at the bottom. Its not the typical git clone, so read carefully.
+**EOD2 requires Python 3 (version 3.8 or greater) and pip3.**
 
 `src/eod2_data` folder contains all the stock data in `daily` folder.
 
-**IMPORTANT**: _Make sure to read the wiki on Usage. Please raise an issue if you have difficulty installing or using my scripts. I respond to all issues and questions_ :relaxed:
+**IMPORTANT**: _Make sure to read the wiki on Usage. Please raise an issue or use [Discussions](https://github.com/BennyThadikaran/eod2/discussions) if you have difficulty installing or using my scripts. I respond to all issues and questions_ :relaxed:
 
-## For Non Git Users ([Git instructions below](#for-git-users))
+Linux users - use `pip3` and `python3` for instructions below
 
-### 1. Download the zip file for this repository and extract the contents.
+## Download the repo as zip ([See Git instructions below](#for-git-users))
+
+**1. Download the zip file for this repository and extract the contents.**
 
 Open a terminal in the project folder or `cd` into the project folder. Copy paste the below commands and press enter.
 
-### 2. Install the dependencies using pip3.
+**2. Install the dependencies using pip3.**
 
 ```bash
-pip3 install -r requirements.txt
+pip install -r requirements.txt
 ```
 
-### 3. Download eod2_data
+**3. Download eod2_data**
+
 Run `setup.py` to download and extract the `eod2_data` folder. This folder contains all the stock data in `daily` and `delivery` folders
 
 ```bash
-python3 setup.py
+py setup.py
 ```
 
-### 4. Sync latest Stock data
+**4. Sync latest Stock data**
 
 `cd` into src folder and run `init.py` to get updated with the latest data.
 
 ```bash
 cd src/
-python3 init.py
+py init.py
 ```
 
 ## For Git users
 
-### 1. To clone the repo and the `eod2_data` submodule
+**1. To clone the repo and the `eod2_data` submodule**
 
 ```bash
 git clone --recurse-submodules https://github.com/BennyThadikaran/eod2.git
@@ -44,18 +45,18 @@ git clone --recurse-submodules https://github.com/BennyThadikaran/eod2.git
 
 > If you cloned the repo without `--recurse-submodules` and the eod2_data folder is empty, run `git submodule update --init` to resolve.
 
-### 2. Install Dependencies with pip3
+**2. Install Dependencies with pip**
 
 ```bash
-pip3 install -r requirements.txt
+pip install -r requirements.txt
 ```
 
-### 3. Sync latest Stock data
+**3. Sync latest Stock data**
 
 Run `src/init.py` to get the latest data.
 
 ```bash
-python3 src/init.py
+py src/init.py
 ```
 
 ## Updating the GIT repo
