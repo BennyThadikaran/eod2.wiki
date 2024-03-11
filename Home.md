@@ -13,7 +13,9 @@
 
 If you've following the installation instructions, here is instructions to get you started.
 
-The src folder contains three main files:
+All stock CSV data is stored in `src/eod2_data/daily`
+
+The `src` folder contains three main files:
 
 **`init.py`**
 
