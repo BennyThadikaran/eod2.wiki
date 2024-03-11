@@ -9,25 +9,41 @@
 * **[Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)**
 ***
 
-An automated python script to download and update NSE stocks, indices, and delivery data.
+## Quick Start
 
-Stock Data is stored as CSV files and adjusted for splits and bonus.
- - Readily usable with tools like Pandas, Backtrader etc.
- - Usable in Market analysis and technical analysis.
+If you've following the installation instructions, here is instructions to get you started.
 
-## Features
+The src folder contains three main files:
 
-- Daily EOD data for over 2000 NSE stocks since 1995.
-- Stores OHLCV and delivery data of individual stocks and indices in csv files.
-- Automatically syncs data up to the current date while keeping track of NSE holidays.
-- Makes historical adjustments for splits and bonuses.
-- Keeps track of stock ISIN for changes in company/symbol code and applies changes.
-- Prints colored alerts when [NIFTY PE](https://www.samco.in/knowledge-center/articles/nifty-50-pe-ratio/) is below 20 and above 25.
-- Plot OHLC data with marked support and resistance levels and colored bars for high delivery days.
-- Works in both Linux and Windows.
+**`init.py`**
 
-## Notes
+To download and update the latest NSE EOD data. Run it daily after 7pm for best results. Alternatively run it weekly or any time that suits your requirements.
 
-- CSV files for OHLC and delivery data can be found in `src/eod2_data/daily` and `src/eod2_data/delivery`.
-- All available indices are listed in 'sector_watchlist.csv'. Additional indices can be added by editing this file.
-- **Stock data before 2005 may not be fully adjusted** as NSE does not provide adjustment data before this year.
+**`plot.py`**
+ 
+To quickly plot charts with sma, ema, volume and relative strength indicators. 
+- It has mouse/keyboard support for drawing basic trendlines, horizontal lines and marking levels. 
+- All technical drawings are saved to `src/data/lines` and reloaded on every run.
+
+Below are some simple comands to get started. See [Basic Usage](Plot.py-‐-Basic-Usage) for more info
+```bash
+# Use n and p on keyboard to switch to next and previous charts
+py plot.py --sym tcm hdfcbank natcopharm 
+
+# symbols with spaces must be quoted
+py plot.py --sym 'nifty 50' 'nifty 100' 
+```
+
+**`dget.py`**
+
+This is used for delivery data analysis. It shows the delivery Quantity and Traded Quantity as a multiple of its 60 Day average. This is similar to the delivery percent displayed on NSE website. See [Delivery Analysis](Delivery-Analysis-using-Plot.py-and-Dget.py) for more info.
+
+```bash
+py dget.py --sym tcs infy
+```
+
+You can also use `plot.py` to display this data, visually on charts.
+
+```bash
+py plot.py --sym tcs --dlv
+```
