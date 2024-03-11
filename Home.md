@@ -1,6 +1,4 @@
-* **Installation**
-  * **[Linux and Mac](Installation-for-Linux-and-Mac)**
-  * **[Windows](Installation-for-Windows)**
+* **[Installation](Installation)**
 * **[Usage](Usage)**
 * **[Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)**
 * **[Plot.py - Watchlists and presets](Plot.py-‐-Watchlists-and-Presets)**
