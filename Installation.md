@@ -76,6 +76,7 @@ This will not update `src/eod2_data` folder.
 ```bash
 git reset --hard HEAD
 git clean -f
+git checkout main
 git pull
 ```
 
