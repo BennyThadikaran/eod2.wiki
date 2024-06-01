@@ -3,7 +3,7 @@ It allows you to tap into events while executing init.py and run user-defined Py
 
 To get started:
 
-1. Create an empty Python file with a name of your choice and save it anywhere on your filesystem.
+1. Create an empty Python file with a name of your choice and save it anywhere on your filesystem (even outside the project root).
 2. Create or edit `src/defs/user.json` and add `INIT_HOOK` with the file path to your Python file.
 
 ```json
@@ -74,7 +74,9 @@ If using Python classes, provide the Class name to `INIT_HOOK` in `user.json`. I
 }
 ```
 
-**Note:** Type hints are not necessary. They are just added here for clarity.
+**Note:** 
+- Type hints are not necessary. They are just added here for clarity.
+- Only functions that are defined will be executed. Only include functions you require.
 
 |Event/Function name|Description|
 |---|---|
