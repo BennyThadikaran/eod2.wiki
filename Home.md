@@ -7,6 +7,7 @@
 * **[Configuration](Configuration)**
 * **[Automate using Crontab - Linux](Automate-using-Crontab-‐-Linux)**
 * **[Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)**
+* **[Run custom Python code while syncing data](Run-custom-Python-code-while-syncing-data)**
 ***
 
 ## Quick Start
