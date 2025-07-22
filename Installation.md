@@ -40,12 +40,12 @@ py init.py
 **1. To clone the repo and the `eod2_data` submodule**
 
 ```bash
-git clone --depth 1 --recurse-submodules --no-shallow-submodules https://github.com/BennyThadikaran/eod2.git
+git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/BennyThadikaran/eod2.git
 ```
 
 > If you cloned the repo without `--recurse-submodules` and the eod2_data folder is empty, run `git submodule update --init` to resolve.
 
-> `--depth 1` and `--no-shallow-submodules` ensures only the latest changes are cloned and not the entire history. This reduces the download size and saves time. :smile: 
+> `--depth 1` and `--shallow-submodules` ensures only the latest changes are cloned and not the entire history. This reduces the download size and saves time. :smile: 
 
 **2. Install Dependencies with pip**
 
