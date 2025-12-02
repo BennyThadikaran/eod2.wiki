@@ -20,10 +20,10 @@ pip install -r requirements.txt
 
 **3. Download eod2_data**
 
-Run `setup.py` to download and extract the `eod2_data` folder. This folder contains all the stock data in `daily` and `delivery` folders
+Run `setup_data.py` to download and extract the `eod2_data` folder. This folder contains all the stock data in `daily` and `delivery` folders
 
 ```bash
-py setup.py
+py setup_data.py
 ```
 
 **4. Sync latest Stock data**
