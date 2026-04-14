@@ -4,6 +4,7 @@
 * **[Plot.py - Watchlists and presets](Plot.py-‐-Watchlists-and-Presets)**
 * **[Plot.py - Drawing Trends and Trading Lines](Plot.py-‐-Drawing-Trends-and-Trading-lines)**
 * **[Plot.py - Delivery Analysis using Plot.py and Dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)**
+* **[plot_breadth.py ‐ Plot market breadth indicators](https://github.com/BennyThadikaran/eod2/wiki/plot_breadth.py-%E2%80%90-Plot-market-breadth-indicators)**
 * **[Configuration](Configuration)**
 * **[Automate using Crontab - Linux](Automate-using-Crontab-‐-Linux)**
 * **[Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)**
@@ -21,6 +22,10 @@ The `src` folder contains three main files:
 **`init.py`**
 
 To download and update the latest NSE EOD data. Run it daily after 7pm for best results. Alternatively run it weekly or any time that suits your requirements.
+
+**market_breadth_sync.py`**
+
+Update and syncs the latest indicator values. Make sure latest data has been updated using init.py. See [plot_breadth.py ‐ Plot market breadth indicators](https://github.com/BennyThadikaran/eod2/wiki/plot_breadth.py-%E2%80%90-Plot-market-breadth-indicators)
 
 **`plot.py`**
  
