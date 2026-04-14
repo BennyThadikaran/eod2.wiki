@@ -4,6 +4,12 @@
 
 It helps visualize how broad or strong a market move is relative to the index price.
 
+Before proceeding, make sure all data and indicators are up-to-date
+
+1. Sync EOD2 data to the latest date - `py init.py`
+
+2. Sync the breadth indicators to the latest date - `py market_breadth_sync.py`
+
 ## Basic Usage
 
 ```bash
