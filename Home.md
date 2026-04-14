@@ -23,7 +23,7 @@ The `src` folder contains three main files:
 
 To download and update the latest NSE EOD data. Run it daily after 7pm for best results. Alternatively run it weekly or any time that suits your requirements.
 
-**market_breadth_sync.py`**
+**`market_breadth_sync.py`**
 
 Update and syncs the latest indicator values. Make sure latest data has been updated using init.py. See [plot_breadth.py ‐ Plot market breadth indicators](https://github.com/BennyThadikaran/eod2/wiki/plot_breadth.py-%E2%80%90-Plot-market-breadth-indicators)
 
