@@ -1,10 +1,7 @@
 * **[Installation](Installation)**
 * **[Usage](Usage)**
-* **[Plot.py - Basic Usage](Plot.py-‐-Basic-Usage)**
-* **[Plot.py - Watchlists and presets](Plot.py-‐-Watchlists-and-Presets)**
-* **[Plot.py - Drawing Trends and Trading Lines](Plot.py-‐-Drawing-Trends-and-Trading-lines)**
-* **[Plot.py - Delivery Analysis using Plot.py and Dget.py](Delivery-Analysis-using-Plot.py-and-Dget.py)**
-* **[plot_breadth.py ‐ Plot market breadth indicators](https://github.com/BennyThadikaran/eod2/wiki/plot_breadth.py-%E2%80%90-Plot-market-breadth-indicators)**
+* **[Using Chart.py](Using-chart.py)**
+* **[Plugins in Chart.py](Plugins-in-chart.py)**
 * **[Configuration](Configuration)**
 * **[Automate using Crontab - Linux](Automate-using-Crontab-‐-Linux)**
 * **[Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)**
