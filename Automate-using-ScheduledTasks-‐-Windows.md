@@ -1,30 +1,85 @@
-**Copy below lines and save it as `eod.ps1` in the project folder.**
-```bash
+# 3-Minute Setup Guide (Windows 10 & Windows 11)
+
+Follow these steps to automatically run the market data sync every weekday after the NSE daily reports are published.
+
+## Step 1: Create the script
+
+In your project folder, create a new file named **`eod.ps1`**.
+
+Copy and paste the following into the file:
+
+```powershell
 $LOG_FILE = "$([Environment]::GetFolderPath('Desktop'))\tasks.log"
 
 py init.py >> "$LOG_FILE" 2>&1
 ```
-The above script will run `py init.py` and save all output to `tasks.log` on your Desktop.
 
-### Create a task with [ScheduledTasks](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/?view=windowsserver2022-ps).
+Save the file.
 
-Open the project folder in **` File Explorer `.** Press `ALT + f` to open the file menu. Press `r` to open **` PowerShell `** in the project folder.
+Above script runs  `init.py` file and saves all output (including errors) to a log file named `tasks.log` on your Desktop. This helps you track what happened each time the script runs.
 
-Copy-paste the below commands into `PowerShell` and press enter. 
-```bash
-$ACTION = New-ScheduledTaskAction -Execute "powershell.exe" -Argument ".\eod.ps1" -WorkingDirectory (Get-Location).path
+---
 
-$TRIGGER = New-ScheduledTaskTrigger -Weekly -At 19:15 -DaysOfWeek Monday,Tuesday,Wednesday,Thursday,Friday
+## Step 2: Open PowerShell in the project folder
 
-Register-ScheduledTask -Action $ACTION -Trigger $TRIGGER -TaskPath "$env:UserName" -TaskName 'EOD2' -Description 'EOD2 Market data sync'
+Open your project folder in **File Explorer**.
+
+Then do one of the following:
+
+* **Recommended:** Right-click inside the folder and choose **Open in Terminal**.
+* **Or:** Click the address bar, type `powershell`, and press **Enter**.
+
+A PowerShell window will open in your project folder.
+
+---
+
+## Step 3: Create the scheduled task
+
+Copy and paste the following into PowerShell and press **Enter**.
+
+```powershell
+$SCRIPT = Join-Path (Get-Location) "eod.ps1"
+
+$ACTION = New-ScheduledTaskAction `
+    -Execute "powershell.exe" `
+    -Argument "-ExecutionPolicy Bypass -File `"$SCRIPT`"" `
+    -WorkingDirectory (Get-Location).Path
+
+$TRIGGER = New-ScheduledTaskTrigger `
+    -Weekly `
+    -At 19:15 `
+    -DaysOfWeek Monday,Tuesday,Wednesday,Thursday,Friday
+
+Register-ScheduledTask `
+    -Action $ACTION `
+    -Trigger $TRIGGER `
+    -TaskPath "$env:UserName" `
+    -TaskName "EOD2" `
+    -Description "EOD2 Market data sync"
 ```
 
-1. The First line creates a task to execute `eod.ps1` from the project folder.
-1. The Task will run at 7:15 pm from Monday to Friday.
-2. The last line will register the Scheduled Task with the task name `EOD2`.
+That's it. Your computer will now automatically run the script **every Monday to Friday at 7:15 PM**.
 
-If you wish to remove the task, open PowerShell and type `Unregister-ScheduledTask -TaskName 'EOD2'` and press enter.
+The script's output is saved to **`tasks.log`** on your Desktop.
 
-You can read more about [Windows Scheduled tasks](https://learn.microsoft.com/en-us/powershell/module/scheduledtasks/?view=windowsserver2022-ps).
+> **Why 7:15 PM?** NSE daily reports are typically updated after **7:00 PM**, so scheduling the task for **7:15 PM or later** ensures the latest data is available.
 
-**NSE Daily reports get updated after 7 pm, so preferably schedule script execution post 7 pm only.**
+## Remove the scheduled task
+
+If you want to stop the automatic execution, open PowerShell and run:
+
+```powershell
+Unregister-ScheduledTask -TaskName "EOD2"
+```
+
+## Troubleshooting
+
+* **The task did not run**
+
+  * Open **Task Scheduler** and check that the **EOD2** task was created successfully.
+  * Review **`tasks.log`** on your Desktop for any error messages.
+
+- **The task did not run**
+
+  * Open **Task Scheduler** by pressing the **Start** button, typing **Task Scheduler**, and selecting it from the results. In the left panel, expand **Task Scheduler Library**, then look for your username folder (if present) and locate the **EOD2** task. Confirm that the task exists and check its status and last run result.
+  * Review **`tasks.log`** on your Desktop for any error messages.
