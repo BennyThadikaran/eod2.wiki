@@ -7,24 +7,23 @@ This guide focuses on day-to-day usage. Plugin indicators and configuration opti
 
 ## Contents
 
-* [[CLI usage](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#cli-usage)](#cli-usage)
+* [CLI usage](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#cli-usage)
 
-  * [[Choosing a chart source](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#choosing-a-chart-source)](#choosing-a-chart-source)
-  * [[Managing watchlists and presets](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#managing-watchlists-and-presets)](#managing-watchlists-and-presets)
-  * [[Adding indicators](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#adding-indicators)](#adding-indicators)
-  * [[General options](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#general-options)](#general-options)
-  * [[Saving charts as images](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#saving-charts-as-images)](#saving-charts-as-images)
-* [[Using an interactive chart](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#using-an-interactive-chart)](#using-an-interactive-chart)
+  * [Choosing a chart source](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#choosing-a-chart-source)
+  * [Managing watchlists and presets](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#managing-watchlists-and-presets)
+  * [Adding indicators](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#adding-indicators)
+  * [General options](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#general-options)
+  * [Saving charts as images](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#saving-charts-as-images)
+* [Using an interactive chart](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#using-an-interactive-chart)
 
-  * [[Keyboard shortcuts](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#keyboard-shortcuts)](#keyboard-shortcuts)
-  * [[Jumping to a specific chart](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#jumping-to-a-specific-chart)](#jumping-to-a-specific-chart)
-  * [[Making stock selections](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#making-stock-selections)](#making-stock-selections)
-* [[Drawing on charts](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#drawing-on-charts)](#drawing-on-charts)
-
-  * [[Entering draw mode](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#entering-draw-mode)](#entering-draw-mode)
-  * [[Drawing lines](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#drawing-lines)](#drawing-lines)
-  * [[Deleting drawings](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#deleting-drawings)](#deleting-drawings)
-  * [[Drawing persistence](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#drawing-persistence)](#drawing-persistence)
+  * [Keyboard shortcuts](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#keyboard-shortcuts)
+  * [Jumping to a specific chart](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#jumping-to-a-specific-chart)
+  * [Making stock selections](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#making-stock-selections)
+* [Drawing on charts](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#drawing-on-charts)
+  * [Entering draw mode](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#entering-draw-mode)
+  * [Drawing lines](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#drawing-lines)
+  * [Deleting drawings](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#deleting-drawings)
+  * [Drawing persistence](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#drawing-persistence)
   * [Migrating old drawings](#migrating-old-drawings)
 
 ---
