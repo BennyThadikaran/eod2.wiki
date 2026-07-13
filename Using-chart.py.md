@@ -25,6 +25,7 @@ This guide focuses on day-to-day usage. Plugin indicators and configuration opti
   * [[Drawing lines](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#drawing-lines)](#drawing-lines)
   * [[Deleting drawings](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#deleting-drawings)](#deleting-drawings)
   * [[Drawing persistence](https://github.com/BennyThadikaran/eod2/wiki/Using-chart.py/_edit#drawing-persistence)](#drawing-persistence)
+  * [Migrating old drawings](#migrating-old-drawings)
 
 ---
 
@@ -522,3 +523,18 @@ They are organized by symbol and timeframe.
 Drawings are saved per timeframe. A drawing made on a daily chart (`--tf d`) will not appear on weekly, monthly, or quarterly charts.
 
 Drawings are saved when the application is exited with `Q`. Use `Q` rather than closing the chart window directly to ensure the current session is stored.
+
+## Migrating old drawings
+
+If you have drawings saved from older versions (stored in pickle format), you can migrate them to the new JSON-based format.
+
+A migration script is included with the project to convert existing drawings automatically. Run the script once, and it will read your old drawing files and write them into `data/drawings.json`.
+
+After migration:
+
+* Your existing drawings will be available in the new format.
+* Drawings will be organized by symbol and timeframe.
+* If drawings for a symbol already exist in `data/drawings.json`, they will be overwritten by the migrated data for that symbol.
+* The old pickle files can be safely removed once you confirm everything has been migrated correctly.
+
+It is recommended to keep a backup of your old drawing files before running the migration.
