@@ -25,21 +25,28 @@ To download and update the latest NSE EOD data. Run it daily after 7pm for best 
 
 **`market_breadth_sync.py`**
 
-Update and syncs the latest indicator values. Make sure latest data has been updated using init.py. See [plot_breadth.py ‐ Plot market breadth indicators](https://github.com/BennyThadikaran/eod2/wiki/plot_breadth.py-%E2%80%90-Plot-market-breadth-indicators)
+Update and syncs the latest indicator values. Make sure latest data has been updated using init.py.
 
-**`plot.py`**
+**`chart.py`**
  
-To quickly plot charts with sma, ema, volume and relative strength indicators. 
+To quickly plot charts with various indicators including your own custom indicators. 
 - It has mouse/keyboard support for drawing basic trendlines, horizontal lines and marking levels. 
-- All technical drawings are saved to `src/data/lines` and reloaded on every run.
+- All technical drawings are saved to `src/data/drawings.json` and reloaded on every run.
 
-Below are some simple comands to get started. See [Basic Usage](Plot.py-‐-Basic-Usage) for more info
+Below are some simple comands to get started. See [Using chart.py](Using-chart.py) for more info
 ```bash
 # Use n and p on keyboard to switch to next and previous charts
-py plot.py --sym tcm hdfcbank natcopharm 
+py chart.py --sym tcm hdfcbank natcopharm 
+```
 
-# symbols with spaces must be quoted
-py plot.py --sym 'nifty 50' 'nifty 100' 
+Symbols containing spaces must be quoted
+```bash
+py chart.py --sym 'nifty 50' 'nifty 100'
+```
+
+Alternatively you can also use aliases for common indices. To get a list of aliases run `py chart.py --ls`
+```
+py chart.py --sym n50 n100
 ```
 
 **`dget.py`**
@@ -50,8 +57,8 @@ This is used for delivery data analysis. It shows the delivery Quantity and Trad
 py dget.py --sym tcs infy
 ```
 
-You can also use `plot.py` to display this data, visually on charts.
+You can also use `chart.py` to display this data, visually on charts.
 
 ```bash
-py plot.py --sym tcs --dlv
+py chart.py --sym tcs --dlv
 ```
