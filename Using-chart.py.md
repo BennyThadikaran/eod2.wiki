@@ -521,10 +521,4 @@ They are organized by symbol and timeframe.
 
 Drawings are saved per timeframe. A drawing made on a daily chart (`--tf d`) will not appear on weekly, monthly, or quarterly charts.
 
-For example:
-
-* Daily Reliance drawings appear only on Reliance daily charts.
-* Weekly Reliance drawings appear only on Reliance weekly charts.
-* Drawings for Reliance do not appear on TCS charts.
-
 Drawings are saved when the application is exited with `Q`. Use `Q` rather than closing the chart window directly to ensure the current session is stored.
