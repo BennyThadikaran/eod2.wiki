@@ -251,6 +251,8 @@ overlay
 
 Use this style when the indicator uses the same price scale as the candles.
 
+![Chart Panels](https://res.cloudinary.com/doyu4uovr/image/upload/s--_0iE72Gv--/c_scale,f_auto,w_800/v1783929961/EOD2/eod2-chart-panel_hap9ly.png)
+
 ---
 
 ## Lower panel plugins
