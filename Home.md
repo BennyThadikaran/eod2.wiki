@@ -2,6 +2,7 @@
 * **[Usage](Usage)**
 * **[Using Chart.py](Using-chart.py)**
 * **[Plugins in Chart.py](Plugins-in-chart.py)**
+* **[AI‐Powered Market Indicator Plugin Generation](AI‐Powered-Market-Indicator-Plugin-Generation)**
 * **[Configuration](Configuration)**
 * **[Automate using Crontab - Linux](Automate-using-Crontab-‐-Linux)**
 * **[Automate using ScheduledTasks - Windows](Automate-using-ScheduledTasks-‐-Windows)**
