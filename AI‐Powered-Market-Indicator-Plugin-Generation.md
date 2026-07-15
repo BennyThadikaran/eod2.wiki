@@ -10,11 +10,15 @@ The prompt is tested and optimized for both **ChatGPT** and **DeepSeek**.
 
 ## 🚀 Quick Start
 
-### Step 1: Attach the Prompt File
+### Step 1: Start a New AI Chat Session
+
+Start a fresh conversation. For DeepSeek, choose Expert if necessary.
+
+### Step 2: Attach the Prompt File
 
 Attach the entire `src/renderer/plugins/plugin-ai-prompt.md` file to the AI chat.
 
-Or alternatively open it and copy its entire contents into the prompt.
+Or alternatively open the file and copy its entire contents into the prompt.
 
 This prompt contains:
 
@@ -24,11 +28,7 @@ This prompt contains:
 - Coding standards and helper utilities
 - Output format specifications
 
-### Step 2: Start a New AI Chat Session
-
-- Start a fresh conversation. For DeepSeek, choose Expert if necessary.
-- Paste the prompt as the first message
-- The AI will acknowledge and ask which indicator you'd like to generate
+The AI will acknowledge and ask which indicator you'd like to generate
 
 ### Step 3: Request Your Indicator
 
@@ -46,12 +46,11 @@ Alternatively you may add:
 ```
 
 ```
-"Stochastic Oscillator"
-```
-
-```
 "Money Flow Index (MFI) with a 14-period default and overbought/oversold lines at 80/20"
 ```
+
+> You can also request use of third party libraries like `TA-Lib` or `pandas-ta`. 
+> Make sure to install these libraries before running the plugins.
 
 ### Step 4: Save the Generated Files
 
