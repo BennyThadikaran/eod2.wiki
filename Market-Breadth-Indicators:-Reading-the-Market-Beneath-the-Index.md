@@ -18,15 +18,14 @@ Breadth is not a precise timing tool. A divergence can persist for weeks or mont
 ## Contents
 
 1. What Market Breadth Measures
-2. Percentage of Stocks Above the 50-Day Moving Average
-3. Percentage of Stocks Above the 200-Day Moving Average
-4. Cumulative Net 52-Week Highs
-5. Advance-Decline Line
-6. Ratio-Adjusted McClellan Oscillator
-7. Combining Breadth Indicators
-8. Early Signs of Market Tops
-9. Early Signs of Market Bottoms
-10. Common Warning Signs and Analytical Mistakes
+2. Percentage of Stocks Above Key Moving Averages
+3. Cumulative Net 52-Week Highs
+4. Advance-Decline Line
+5. Ratio-Adjusted McClellan Oscillator
+6. Combining Breadth Indicators
+7. Early Signs of Market Tops
+8. Early Signs of Market Bottoms
+9. Common Warning Signs and Analytical Mistakes
 
 ---
 
@@ -60,184 +59,149 @@ Divergences are warnings, not immediate reversal signals. They indicate that the
 
 ---
 
-## 2. Percentage of Stocks Above the 50-Day Moving Average
+## 2. Percentage of Stocks Above Key Moving Averages
 
-The percentage of stocks above their 50-day moving average measures the proportion of the market currently trading above an intermediate-term trend reference.
+The percentage of stocks trading above a moving average shows how broadly the market is participating in an advance or decline.
 
-It answers a practical question:
+Two versions are especially useful:
 
-> How much of the market is participating in a reasonably healthy intermediate-term trend?
+* The percentage above the **50-day moving average** measures intermediate-term momentum.
+* The percentage above the **200-day moving average** measures long-term market health.
 
-Because the 50-day moving average responds faster than the 200-day average, this indicator is sensitive to changes in market momentum. It can weaken quickly during corrections and improve rapidly during rebound phases.
+Both indicators answer a similar question:
 
-### How to interpret it
+> How many stocks are participating in a healthy trend?
 
-A high reading means a large percentage of stocks are trading above their 50-day averages. This usually reflects strong and widespread participation.
+The difference is the time horizon.
 
-A low reading means most stocks are trading below their 50-day averages. This indicates broad weakness, although extremely low readings may also reflect a deeply oversold market.
+The 50-day measure responds quickly to changes in momentum, making it useful for evaluating rallies, corrections, and early recoveries. The 200-day measure changes more slowly and is better suited to identifying the market’s underlying regime.
 
-The direction of the indicator is often more informative than a single absolute reading.
+| Measure                   | Main question                                   | Best use                                                      | Character              |
+| ------------------------- | ----------------------------------------------- | ------------------------------------------------------------- | ---------------------- |
+| Above the 50-day average  | How broadly is the market participating now?    | Momentum shifts, rallies, pullbacks, and breadth thrusts      | Faster but noisier     |
+| Above the 200-day average | How much of the market is structurally healthy? | Market regimes, long-term deterioration, and major recoveries | Slower but more stable |
 
-**Consider four broad conditions:**
+### A shared interpretation framework
+
+The direction of these indicators is often more informative than a single absolute reading.
 
 #### High and rising
 
-This is usually constructive. More stocks are joining the advance, and existing trends are being maintained.
+Broad participation is strong and expanding.
 
-An index breakout accompanied by a rising percentage of stocks above their 50-day averages has stronger internal confirmation than a breakout occurring while the percentage is falling.
+For the 50-day measure, this indicates healthy intermediate-term momentum. For the 200-day measure, it shows that a large percentage of stocks are maintaining long-term uptrends.
+
+An index advance supported by rising participation is generally more convincing than one driven by only a small number of large stocks.
 
 #### High but falling
 
-The market may still appear strong, but participation is beginning to narrow.
+Participation remains relatively healthy, but it is beginning to narrow.
 
-This does not necessarily mean a major top is forming. It may simply reflect rotation, profit-taking, or a normal consolidation. However, if the deterioration persists while the index continues making new highs, the divergence deserves attention.
+A brief decline may reflect sector rotation, profit-taking, or a normal consolidation. Persistent deterioration is more significant, particularly when the index continues making new highs.
+
+This condition should usually be treated as a warning rather than an immediate sell signal.
 
 #### Low and falling
 
-This reflects widespread intermediate-term weakness. During strong downtrends, the indicator can remain depressed for an extended period.
+Weakness is widespread and continuing to expand.
 
-Traders should avoid assuming that a low reading is automatically bullish. Oversold markets can become more oversold.
+A low reading should not automatically be interpreted as bullish. During sustained downtrends, the percentage of stocks above either moving average can remain depressed for an extended period.
+
+Oversold markets can become more oversold.
 
 #### Low but rising
 
-This can be an early sign of internal recovery. More stocks are reclaiming their 50-day averages even if the index has not yet produced an obvious breakout.
+Market internals are beginning to improve.
 
-This condition becomes more meaningful when accompanied by stronger advance-decline data, fewer new lows, improving sector participation, and positive price action in major indices.
+In the 50-day measure, this may be an early sign of a broad rebound. In the 200-day measure, it may indicate that long-term deterioration is stabilizing and a more durable recovery is beginning.
 
-### Useful signals
+The signal becomes more meaningful when supported by improving advance-decline data, fewer new lows, stronger sector participation, and constructive price action in the major indices.
+
+### What the 50-day measure reveals
+
+Because the 50-day moving average responds relatively quickly, this indicator is useful for identifying changes in intermediate-term momentum.
 
 #### Breadth thrusts
 
-A rapid move from deeply depressed levels to broad participation can indicate a meaningful change in demand.
+A rapid move from deeply depressed readings to broad participation can indicate a meaningful change in demand.
 
-The exact threshold matters less than the character of the move. A powerful breadth thrust shows that buying is not limited to a few defensive or large-cap stocks. Capital is entering many parts of the market simultaneously.
+The exact threshold is less important than the speed and strength of the move. A powerful breadth thrust shows that buying is spreading across the market rather than remaining concentrated in a few defensive or large-cap stocks.
 
-Such moves are often seen after:
+Breadth thrusts are often seen after:
 
-- Capitulation declines.
-- Major policy or liquidity shifts.
-- Important market lows.
-- Failed breakdowns.
-- Sharp resets in positioning and sentiment.
+* Capitulation declines.
+* Major policy or liquidity shifts.
+* Important market lows.
+* Failed breakdowns.
+* Sharp resets in positioning and sentiment.
 
-A breadth thrust is generally more significant than a slow, hesitant improvement.
+A rapid, decisive expansion in participation is generally more significant than a slow and hesitant improvement.
 
 #### Failure to recover
 
-After a market correction, observe how many stocks can reclaim their 50-day averages.
+After a correction, observe how many stocks reclaim their 50-day averages.
 
-If the index rebounds strongly but the percentage above the 50-day average remains weak, the rally may be narrow, defensive, or driven by short covering. This is less convincing than a rebound in which participation expands rapidly.
+If an index rebounds strongly but the percentage above the 50-day average remains weak, the rally may be narrow, defensive, or driven largely by short covering.
 
-#### Divergence near highs
+A rebound is more convincing when participation expands quickly alongside the index.
 
-Suppose an index reaches a fresh high, but the percentage of stocks above the 50-day average forms a lower high. This suggests that fewer stocks are supporting the move.
+#### Divergence near market highs
 
-One isolated divergence may be harmless. Repeated divergences, especially across several breadth measures, indicate growing fragility.
+An index may reach a new high while the percentage of stocks above their 50-day averages forms a lower high.
 
-### Best use
+This suggests that fewer stocks are supporting the advance.
 
-This indicator is particularly useful for:
+One isolated divergence may be harmless. Repeated divergences, especially when confirmed by other breadth indicators, point to increasing fragility.
 
-- Monitoring intermediate-term momentum.
-- Assessing the quality of rallies and pullbacks.
-- Detecting participation changes relatively early.
-- Identifying breadth thrusts.
-- Comparing the strength of successive market advances.
+### What the 200-day measure reveals
 
-It is more responsive than the 200-day measure, but that also makes it noisier.
+The 200-day measure provides a broader view of structural market health.
 
----
+It is particularly useful for distinguishing between:
 
-## 3. Percentage of Stocks Above the 200-Day Moving Average
+* A temporary correction within a healthy bull market.
+* A broad transition from a bull market to a bear market.
+* A short-term rebound inside a structurally weak market.
+* The early stages of a long-term recovery.
 
-The percentage of stocks above their 200-day moving average measures the proportion of stocks in long-term uptrends.
+A market can produce a strong rally while most stocks remain below their 200-day averages. In that situation, the advance may be tradable, but long-term confirmation is still incomplete.
 
-It answers a broader question:
+Conversely, if the 200-day measure remains strong while the 50-day measure weakens, the market may simply be experiencing a normal correction within an established uptrend.
 
-> How much of the market is structurally healthy?
+Near major lows, stabilization in the 200-day measure can be important. The index may fall to another low while the percentage of stocks above their 200-day averages stops declining. This suggests that the average stock is no longer deteriorating at the same pace.
 
-The 200-day moving average changes slowly. As a result, this indicator is less useful for short-term timing but highly valuable for identifying the market’s underlying regime.
+A sustained upturn is more meaningful than a brief bounce. Long-term recoveries usually involve a gradual expansion in the number of stocks reclaiming their 200-day averages.
 
-### How to interpret it
+### Reading the 50-day and 200-day measures together
 
-A rising percentage indicates that more stocks are entering or maintaining long-term uptrends.
+The two indicators are most useful when viewed as a combined framework.
 
-A falling percentage shows that long-term damage is spreading across the market.
+| 50-day measure | 200-day measure  | Likely interpretation                                                                       |
+| -------------- | ---------------- | ------------------------------------------------------------------------------------------- |
+| Rising         | Rising           | Intermediate- and long-term participation are improving. This is the strongest combination. |
+| Rising         | Weak or flat     | The market is experiencing a broad rebound, but long-term confirmation remains incomplete.  |
+| Falling        | Strong or rising | The market may be undergoing a normal correction within a healthy long-term regime.         |
+| Falling        | Falling          | Weakness is spreading across both time horizons, indicating a more defensive environment.   |
 
-This indicator often distinguishes between:
+When the 50-day measure improves before the 200-day measure, the market may be in the early stages of a recovery. The key question is whether short-term strength eventually develops into long-term participation.
 
-- A short-term correction within a healthy bull market.
-- A broad transition from bull market to bear market.
-- A temporary rebound inside a structurally weak market.
-- The early stages of long-term recovery.
+When both measures deteriorate, the weakness is more serious because stocks are losing both intermediate- and long-term trend support.
 
-### Important conditions
+### Practical analysis sequence
 
-#### High and rising
+A useful way to apply these indicators is:
 
-This is one of the clearest signs of broad structural strength.
+1. Use the percentage above the **200-day moving average** to identify the broad market regime.
+2. Use the percentage above the **50-day moving average** to evaluate current momentum within that regime.
+3. Compare both indicators with the direction of the major indices.
+4. Look for confirmation from advance-decline data, new highs and lows, and sector participation.
+5. Give more weight to persistent trends and repeated divergences than to a single reading.
 
-The market is not merely being carried by short-term momentum. A large number of stocks are trading above long-term trend references, suggesting healthy institutional demand and broad risk appetite.
-
-#### High but rolling over
-
-Long-term participation may be peaking.
-
-The market can continue rising after this indicator turns down, particularly when major indices are supported by a few large companies. However, persistent deterioration means fewer stocks are maintaining durable uptrends.
-
-This is often a medium-term warning rather than an immediate sell signal.
-
-#### Low and falling
-
-This is characteristic of a structurally weak market.
-
-Rallies may still occur, sometimes sharply, but they are taking place while most stocks remain in long-term downtrends. In this environment, traders should distinguish between a tradable rebound and a confirmed change in market regime.
-
-#### Low but stabilizing
-
-Stabilization can be important near major lows.
-
-The index may make another low while the percentage above the 200-day average stops declining. This suggests that the average stock is no longer deteriorating at the same pace.
-
-A sustained upturn is more significant than a brief bounce. Long-term recoveries usually involve a gradual expansion in the number of stocks reclaiming their 200-day averages.
-
-### The interaction between the 50-day and 200-day measures
-
-These two indicators are most useful when viewed together.
-
-#### Both are rising
-
-Short-term and long-term participation are improving. This is the strongest combination and generally supports a bullish market regime.
-
-#### The 50-day measure rises while the 200-day measure remains weak
-
-The market is experiencing a broad short-term rebound, but long-term confirmation is incomplete.
-
-This is common in the early stages of a potential recovery and during bear-market rallies. The next question is whether improving short-term breadth eventually pulls more stocks above their 200-day averages.
-
-#### The 50-day measure falls while the 200-day measure remains strong
-
-The market may be undergoing a normal correction within a healthy long-term trend.
-
-This is often less concerning than a decline in both measures. Traders should watch whether the 50-day indicator stabilizes before long-term participation begins to deteriorate.
-
-#### Both are falling
-
-Weakness is spreading across both intermediate- and long-term trends. This is a more serious warning and often indicates a risk-off environment.
-
-### Best use
-
-The percentage above the 200-day moving average is especially useful for:
-
-- Determining the broad market regime.
-- Evaluating whether weakness is tactical or structural.
-- Identifying long-term participation deterioration.
-- Confirming major recoveries.
-- Avoiding excessive confidence during narrow index rallies.
+Together, the two measures help distinguish between a healthy advance, a narrow rally, a temporary correction, and a broader deterioration in market structure.
 
 ---
 
-## 4. Cumulative Net 52-Week Highs
+## 3. Cumulative Net 52-Week Highs
 
 Net 52-week highs compare the number of stocks making new 52-week highs with the number making new 52-week lows. A cumulative version adds these daily net readings over time.
 
@@ -319,7 +283,7 @@ Cumulative net 52-week highs are particularly useful for:
 
 ---
 
-## 5. Advance-Decline Line
+## 4. Advance-Decline Line
 
 The advance-decline line tracks the cumulative difference between advancing stocks and declining stocks.
 
@@ -412,7 +376,7 @@ The advance-decline line is especially effective for:
 
 ---
 
-## 6. Ratio-Adjusted McClellan Oscillator
+## 5. Ratio-Adjusted McClellan Oscillator
 
 The McClellan Oscillator is a momentum indicator derived from advancing and declining issues. The ratio-adjusted version normalizes breadth data so that readings remain more comparable even as the total number of listed stocks changes over time.
 
@@ -539,7 +503,7 @@ The ratio-adjusted McClellan Oscillator is particularly useful for:
 
 ---
 
-## 7. Combining Breadth Indicators to See the Larger Picture
+## 6. Combining Breadth Indicators to See the Larger Picture
 
 No single breadth indicator captures every part of market health.
 
@@ -614,7 +578,7 @@ The same principle applies near bottoms. One oversold reading is not enough. A s
 
 ---
 
-## 8. Early Signs of a Market Top
+## 7. Early Signs of a Market Top
 
 Market tops are usually processes rather than single events.
 
@@ -668,7 +632,7 @@ Breadth should not be used to sell merely because the market is “too strong.�
 
 ---
 
-## 9. Early Signs of a Market Bottom
+## 8. Early Signs of a Market Bottom
 
 Market bottoms often begin with exhaustion, stabilization, and then broad expansion.
 
@@ -723,7 +687,7 @@ The first rally from a low is not always the final bottom. Traders should watch 
 
 ---
 
-## 10. Other Warning Signs and Analytical Mistakes
+## 9. Other Warning Signs and Analytical Mistakes
 
 ### Warning sign: The index is strong, but the average stock is weak
 
